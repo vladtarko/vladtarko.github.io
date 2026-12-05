@@ -1,0 +1,373 @@
+{
+  "description": "Curated publication links, abstracts, and optional book-page links for items missing from my-pubs.bib. Titles are matched against CV.md by update_website.py.",
+  "publications": [
+    {
+      "title": "The Allure of the Liberal Dictator: Hayek, Friedman, Samuelson, and Buchanan on the Political Economy of Slippery Slopes",
+      "book_page": "books/allure-of-the-liberal-dictator.html"
+    },
+    {
+      "title": "Understanding Capitalism: An Introduction to Political Economy",
+      "official": "https://www.wiley.com/en-gb/understanding-capitalism-an-introduction-to-political-economy-p-9781509548187",
+      "official_label": "Publisher",
+      "amazon": "https://www.amazon.com/Understanding-Capitalism-Introduction-Political-Economy/dp/1509548181",
+      "book_page": "books/understanding-capitalism.html"
+    },
+    {
+      "title": "Public Governance and the Classical Liberal Perspective: Modern Political Economy Foundations",
+      "official": "https://doi.org/10.1093/oso/9780190267032.001.0001",
+      "official_label": "Publisher",
+      "amazon": "https://www.amazon.com/Public-Governance-Classical-Liberal-Perspective-Foundations/dp/0190267038",
+      "book_page": "books/public-governance.html"
+    },
+    {
+      "title": "Elinor Ostrom: An Intellectual Biography",
+      "official": "https://doi.org/10.5040/9798881812829",
+      "official_label": "Publisher",
+      "amazon": "https://www.amazon.com/Elinor-Ostrom-Intellectual-Vlad-Tarko/dp/1783485892",
+      "book_page": "books/elinor-ostrom-biography.html"
+    },
+    {
+      "title": "Capitalist Alternatives: Models, Taxonomies, Scenarios",
+      "official": "https://doi.org/10.4324/9781315764580",
+      "official_label": "Publisher",
+      "amazon": "https://www.amazon.com/Capitalist-Alternatives-Taxonomies-Scenarios-International/dp/1138789844/",
+      "book_page": "books/capitalist-alternatives.html"
+    },
+    {
+      "title": "The Elgar Companion to Philosophy, Politics, and Economics",
+      "official": "https://murphy.tulane.edu/people/vlad-tarko",
+      "official_label": "Project details"
+    },
+    {
+      "title": "Elinor Ostrom and the Bloomington School: Building a New Approach to Policy and the Social Sciences",
+      "official": "https://doi.org/10.1017/9781788211253",
+      "official_label": "Publisher",
+      "amazon": "https://www.amazon.com/Elinor-Ostrom-Bloomington-School-Building/dp/0228004152/",
+      "book_page": "books/bloomington-school-in-context.html"
+    },
+    {
+      "title": "Coordination without Consensus: Interoperability as a Foundation of Polycentric Governance",
+      "official": "https://doi.org/10.1017/S1744137426100903",
+      "free": "https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/coordination-without-consensus-interoperability-as-a-foundation-for-polycentricity/82E08BCA9FD9FD6131C3267703EA22AA",
+      "free_label": "Open access",
+      "abstract": "This paper explores the concept of interoperability as a fundamental principle in polycentric governance systems, challenging the primacy of overarching rules in maintaining order and coordination. We argue that interoperability offers a more flexible and practical approach to managing complex, heterogeneous governance landscapes. Drawing on insights from institutional economics, network analysis, and Hayekian social theory, we develop a conceptual framework for understanding interoperability in polycentric systems. By prioritizing functional compatibility over consensus, interoperability enables even more diverse governance entities to cooperate effectively without requiring overarching rules or objectives. This reframing of polycentricity opens new avenues for designing adaptive, resilient governance frameworks capable of addressing the challenges of deep social heterogeneity and rapid change."
+    },
+    {
+      "title": "Polycentric Status Contests",
+      "official": "https://doi.org/10.1016/j.jebo.2025.107405",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5394466",
+      "abstract": "As societies become richer, and basic needs are satisfied, zero-sum positional contests gain more prominence, while the regular positive-sum benefits of markets subside in the background. As long argued by Hirsch, Frank and others, the institutions for managing resource scarcity and spurring economic growth, i.e. the institutions of capitalism, may not be particularly well-suited for managing the type of scarcity associated with positional goods. The long-term equilibrium of rich societies may not be as peaceful as many assume if they become overrun by status competitions. This paper provides a typology of positional goods, explaining why some positional competitions are worse than others, and a rent-seeking model of the supply response to positional goods' price changes. The model leads to surprisingly optimistic predictions: markets tend to fragment the worst kinds of positional goods into competing hierarchies of status, tend to dissipate and eliminate some positional goods, and tend to turn the most damaging status competitions into more beneficial prestige competitions. Government interventions, by contrast, often attempt to prop-up monopolistic status hierarchies."
+    },
+    {
+      "title": "Make Liberalism An Intellectual Adventure Again: The Evolution of Hayek's Understanding of Political Freedom",
+      "official": "https://cosmosandtaxis.org/ct-1434-2/",
+      "free": "https://cosmosandtaxis.org/wp-content/uploads/2026/03/Tarko_CT_Vol14_Iss_3_4.pdf",
+      "free_label": "Free PDF",
+      "abstract": "The paper tracks the evolution of Hayek's understanding of political freedom from The Road to Serfdom to The Constitution of Liberty. Hayek's thinking about the nature of rule of law changes as he adopts an evolutionary view on common law, replacing his previous position in terms of the idea of Reichstaat. His concept of personal freedom also changes from one focused on a quantitative concept of freedom of choice and opportunity to a concept of psychological autonomy. This idea of autonomy is related to supporting an unlimited form of entrepreneurial creativity, unconstrained by precautionary social costs arguments. This conceptual transition from freedom of choice to autonomy is also related to Hayek's views about the limits of using negative freedom as a foundation for liberalism. Hayek is looking for a concept of freedom that can be maximized unconditionally, rather than merely for a presumption of liberty (as in Adam Smith) that can be overruled by ever-expanding welfare and social justice concerns. He sees autonomy as providing the intellectual underpinning for what rule of law must be, and as the criterion for constraining democracy—a foundation for what he calls 'truly liberal radicalism'."
+    },
+    {
+      "title": "The Future of Meaningful Work",
+      "official": "https://cosmosandtaxis.org/ct-1456/",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377006",
+      "abstract": "This paper explores the ways in which capitalism both enables and frustrates individualism and the pursuit of self-realization. I discuss the tensions between personal authenticity and the pursuit of well-paying jobs, and the claim that the best way of dealing with the increased uncertainty caused by economic disruption is the more wide-spread adoption and teaching of Sarasvathy's entrepreneurial mindset."
+    },
+    {
+      "title": "Who Is to Put the Bell on the Cat? New Evidence on James M. Buchanan's Early 1980s Involvement with Pinochet's Chile",
+      "official": "https://doi.org/10.1002/soej.12717",
+      "abstract": "Although Milton Friedman's mid-1970s involvement with Pinochet's Chile has generated much controversy, the claim that James M. Buchanan was similarly eager to provide Pinochet's military dictatorship with early 1980s policy advice is increasingly reported as an established fact in the vast scholarly literature on neoliberalism. This article invokes a wealth of previously ignored primary source material that sheds significant new light on Buchanan's early 1980s involvement with Chile. In particular, we evaluate whether Buchanan's May 1980 visit to Chile was an integral part of the Pinochet junta's late 1970s and early 1980s efforts to draft a new constitution. Similarly, we evaluate whether Buchanan's ideas had any significant influence on the views of Pedro Ibáñez and Carlos Cáceres (the most anti-democratic members of Pinochet's Council of State and the primary hosts of Buchanan's May 1980 visit to Chile). Finally, we shed important new light on Buchanan's participation in the highly controversial late 1981 Mont Pèlerin Society meeting in Chile."
+    },
+    {
+      "title": "Kirzner at 50: Putting Competition Back in Competition and Entrepreneurship",
+      "official": "https://doi.org/10.5465/AMPROC.2023.18917symposium",
+      "abstract": "Israel Kirzner's 'Competition and Entrepreneurship' was published fifty years ago this year. In that half-century, many scholars in entrepreneurship and strategic management have built on and criticized his conception of the entrepreneur. However, Kirzner himself saw the work as an explanation of the nature of competition and the entrepreneur's role in the competitive market process. The panel will discuss the role of competition in Kirzner's work and what that means for management and strategy scholars today. More importantly, the panel will discuss what we know today about the nature of competition that Kirzner missed and what Kirzner knew that subsequent scholars have yet to appreciate. Kirzner was responding to a structure-conduct-performance paradigm within industrial organization and an Arrow-Debreu general equilibrium model, both of which dominated economics research in the 1960s and 1970s. Today, research connected to Kirzner's ideas is quite different and spans many more fields. Game theory, evolutionary theory, and simulations are much more prevalent in economics journals. Empirical and policy research is much more micro and digs into the details of how firms and markets organize. Strategy and entrepreneurship scholars increasingly emphasize time, process, uncertainty and judgment, dynamic competition, temporary advantage, and Schumpeterian evolution. With these developments in mind, the panel will discuss the following questions and more: How has our understanding of competition grown since 1973? In which ways did Kirzner anticipate subsequent research that moved away from static general equilibrium theorizing? What insights did Kirzner contribute that we haven't incorporated yet?"
+    },
+    {
+      "title": "Classical Liberalism in Romania, Past and Present",
+      "official": "https://econjwatch.org/articles/classical-liberalism-in-romania-past-and-present",
+      "free": "https://econjwatch.org/file_download/1258/NechitaTarkoMar2023.pdf",
+      "free_label": "Free PDF",
+      "abstract": "From its beginnings in the 19th century to the present day, liberalism in Romania has been closely linked with efforts to integrate Romania within Western European culture and politics. The movement was originally oriented primarily against foreign dominating powers (the Ottoman Empire, Austro-Hungary, and Russia) and their local agents, rather than against the Romanian government as a vector of oppression. The main objective of the liberal movement has been to build and control a 'national state' that would then pursue modernization and institutional reform. After the fall of the communist regime, the classical-liberal tradition had to be rediscovered and even rebuilt."
+    },
+    {
+      "title": "International Regulatory Diversity Over 50 Years: Political Entrepreneurship within Fiscal Constraints",
+      "official": "https://doi.org/10.1007/s11127-022-01011-2",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3894687"
+    },
+    {
+      "title": "Simple Rules for a More Inclusive Economy",
+      "official": "https://doi.org/10.1007/s10657-020-09674-2",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3541213"
+    },
+    {
+      "title": "Self-governance, Robust Political Economy, and the Reform of Public Administration",
+      "official": "https://doi.org/10.1017/S0265052521000273",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3483774",
+      "abstract": "This essay explains how to use the calculus of consent framework to think more rigorously about self-governance, and applies this framework to the issue of evaluating federal regulatory agencies. Robust political economy is the idea that institutions should be designed to work well even under weak assumptions about decision-makers' knowledge and benevolence. I show how the calculus of consent can be used to analyze both incentives and knowledge problems. The calculus is simultaneously a theory of self-governance and a tool for robust political economy analysis. Applying this framework to the case of public administration leads to the conclusion that private goods (such as medicine) tend to be over-regulated, public goods tend to be under-regulated (such as enabling too much pollution), and regulatory agencies tend to be over-centralized (and should in most cases either be replaced with certification markets or moved to state level)."
+    },
+    {
+      "title": "Special Economic Zones and Liberalization Avalanches",
+      "official": "https://doi.org/10.1108/JEPP-01-2021-0008",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2352520"
+    },
+    {
+      "title": "Understanding Post-Communist Transitions",
+      "official": "https://doi.org/10.1007/s11138-019-00452-1"
+    },
+    {
+      "title": "Governing the Banking System: An Assessment of Resilience Based on Elinor Ostrom's Design Principles",
+      "official": "https://doi.org/10.1017/S1744137418000401",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3235752"
+    },
+    {
+      "title": "Freedom of Association and Its Discontents: The Calculus of Consent and the Civil Rights Movement",
+      "official": "https://doi.org/10.1108/S0743-41542019000037B021",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3168593"
+    },
+    {
+      "title": "The Efficiency of Regulatory Arbitrage",
+      "official": "https://doi.org/10.1007/s11127-018-00630-y",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3284144"
+    },
+    {
+      "title": "Escape from Europe: A Calculus of Consent Model of the Origins of Liberal Institutions in North American Colonies",
+      "official": "https://doi.org/10.1007/s10602-018-9264-3",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3199452"
+    },
+    {
+      "title": "James M. Buchanan's 1981 visit to Chile: Knightian Democrat or Defender of the 'Devil's Fix'?",
+      "official": "https://doi.org/10.1007/s11138-017-0410-3"
+    },
+    {
+      "title": "Economic Development in a Rent-Seeking Society: Socialism, State Capitalism, and Crony Capitalism in Vietnam",
+      "official": "https://doi.org/10.1080/02255189.2018.1467831",
+      "free": "https://digitalcommons.bucknell.edu/cgi/viewcontent.cgi?article=2621&context=fac_journ",
+      "free_label": "Free PDF"
+    },
+    {
+      "title": "Polycentric Banking and Macroeconomic Stability",
+      "official": "https://doi.org/10.1017/bap.2016.10",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2686368"
+    },
+    {
+      "title": "Neoliberalism and Regulatory Capitalism: Exploring the 'Freer Markets More Rules' Puzzle",
+      "official": "https://doi.org/10.5465/ambpp.2016.10072abstract",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3042734",
+      "abstract": "Over the past four decades, across the OECD countries and beyond, we observe a simultaneous increase (a) in the number, the budgets, and the staffing of regulatory agencies, as well as the number of regulations, and (b) of economic liberalization as measured by economic freedom and doing business indices. This is the 'freer markets, more rules' or 'more capitalism, more regulations' puzzle. We use this puzzle as a window into the underlining mechanisms behind the complex regulatory developments in advanced democracies and transition economies. The neoliberal agenda of privatization and deregulation seems to have happened in a roundabout manner as a side-effect of regulatory capitalism, rather than by implementing the policy and institutional recommendations of authors like Hayek, Friedman and Buchanan."
+    },
+    {
+      "title": "Why Hayek Matters? The Epistemic Dimension of Comparative Institutional Analysis",
+      "official": "https://doi.org/10.1108/S1529-213420160000021006",
+      "abstract": "Hayek's 'Use of knowledge in society' is often misunderstood. Hayek's point is not just that prices aggregate dispersed knowledge, but also that the knowledge embedded in prices would not exist absent the market process. Later, in The Constitution of Liberty, he argues that this same idea can also be applied to the study of political and collective choice phenomena. Democracy is not just about aggregating preferences. Absent the democratic process, the knowledge necessary to solve collective problems is not generated. We compare this perspective on democracy to Bryan Caplan's and Helen Landemore's theories, and we argue that Hayek's account focused on 'opinion falsification' is richer. Unlike Caplan or Landemore, who adopt a static perspective, Hayek is more interested in the long-term tendencies and feed-back mechanisms. For example, why do Western democracies seem to have gradually moved away from the most deleterious types of economic policies (such as price controls)? Hayek's conjecture is that the democratic process itself is responsible for this. We connect Hayek's conjecture about democracy to the broader argument made by Vincent Ostrom, who has claimed that public choice should study not just incentive structures, but also collective learning processes. We believe that this line of research, that is, comparative institutional analysis based on the collective learning capacities embedded in alternative institutional arrangements, merits a lot more attention than it has received so far. The question 'Which collective choice arrangements have the best epistemic properties?' is one of the most important neglected questions in political economy."
+    },
+    {
+      "title": "Polycentric Stakeholder Analysis: Corporate Governance and Corporate Social Responsibility under Value Heterogeneity",
+      "official": "https://doi.org/10.5465/ambpp.2015.17539abstract",
+      "abstract": "This paper presents a method of stakeholder analysis based on recent developments in the theory of polycentricity and co-production. A polycentric system of governance is a collection of heterogeneous decision centers acting independently, but under a common system of rules and/or norms limiting negative externalities and free riding, and the theory of co-production describes how the different stakeholders are involved in establishing these over-arching rules. We use this theory to model the interactions between different stakeholders of a corporation and the corporate management, providing a new perspective on the broad business case for corporate social responsibility (CSR). The Polycentric Stakeholder Analysis (PSA) framework accommodates stakeholders' heterogeneity of preferences, beliefs and values, and the complex nestedness of stakeholders' governance systems; it is realistic in capturing the imperfect rationality, limited information and potentially opportunistic behavior, while also preserving the key elements of the normative democratic ethos that drives CSR more broadly. We show how CSR managers can determine who the salient stakeholders are, without adopting unrealistic homogenizing assumptions about 'hypernorms' or 'integrative social contracts,' and we provide a simple public economics model, inspired by the calculus of consent, showing how to allocate CSR resources efficiently."
+    },
+    {
+      "title": "The Challenge of Empirically Assessing the Effects of Constitutions",
+      "official": "https://doi.org/10.1080/1350178X.2014.1003580",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2927832"
+    },
+    {
+      "title": "Polycentric Structure and Informal Norms: Competition and Coordination within the Scientific Community",
+      "official": "https://doi.org/10.1080/13511610.2014.985194",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2519001"
+    },
+    {
+      "title": "The Role of Ideas in Political Economy",
+      "official": "https://doi.org/10.1007/s11138-013-0246-4",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2350416"
+    },
+    {
+      "title": "Crony Capitalism: Rent-Seeking, Institutions, and Ideology",
+      "official": "https://doi.org/10.1111/kykl.12048"
+    },
+    {
+      "title": "Institutional Resilience and Economic Systems: Lessons from Elinor Ostrom's work",
+      "official": "https://doi.org/10.1057/ces.2013.29"
+    },
+    {
+      "title": "Co-Production, Polycentricity, and Value Heterogeneity: The Ostroms' Public Choice Institutionalism Revisited",
+      "official": "https://doi.org/10.1017/S0003055413000427"
+    },
+    {
+      "title": "Can Probability Theory Deal with Entrepreneurship?",
+      "official": "https://doi.org/10.1007/s11138-012-0193-5",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2162281"
+    },
+    {
+      "title": "State Capitalism and the Rent-Seeking Conjecture",
+      "official": "https://doi.org/10.1007/s10602-012-9128-1",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2149227"
+    },
+    {
+      "title": "Polycentricity: From Polanyi to Ostrom, and Beyond",
+      "official": "https://doi.org/10.1111/j.1468-0491.2011.01550.x",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2149165",
+      "abstract": "The article overviews and elaborates the concept of polycentricity, defined as a structural feature of social systems of many decision centers having limited and autonomous prerogatives and operating under an overarching set of rules. The article starts by introducing the concept as it was advanced by Michael Polanyi and developed by Elinor and Vincent Ostrom. It continues introducing possible instances of polycentricity as well as related notions, as part of an attempt to further elaborate the concept through a concept design approach that systematically applies the logic of necessary and sufficient conditions. The article concludes by arguing that the polycentricity conceptual framework is not only a robust analytical structure for the study of complex social phenomena, but is also a challenging method of drawing non-ad hoc analogies between different types of self-organizing complex social systems."
+    },
+    {
+      "title": "Challenges to technological and economic foresight in the information society",
+      "official": "https://doi.org/10.1504/IJFIP.2011.043018"
+    },
+    {
+      "title": "From 'Broad Studies' to Internet-based 'Expert Knowledge Aggregation': Notes on the methodology and technology of knowledge integration",
+      "official": "https://doi.org/10.1016/j.futures.2011.06.008",
+      "free": "https://www.academia.edu/5416659/From_Broad_Studies_to_Internet_based_Expert_Knowledge_Aggregation_Notes_on_the_methodology_and_technology_of_knowledge_integration",
+      "free_label": "Free version"
+    },
+    {
+      "title": "The Structure of Government",
+      "official": "https://doi.org/10.4324/9781003276784-11",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4722370",
+      "abstract": "This chapter overviews the classical liberal framework for thinking about the proper scope of government functions and their proper allocation to different levels in a federal system. The similarities to and differences from the standard economic approach based on market failures are explored. I cover three key questions: (1) Which goods should be produced by government, funded by government but produced by markets, or left entirely to markets? The distinction between public-private partnerships, vouchers, and cash transfers is also discussed. (2) How should various markets be regulated—by legislatures, by regulatory agencies, by tort law, or by market mechanisms like reputation, certification, and accreditation? (3) Given some answers to the first two questions, at what geographical scale should the government intervention happen?"
+    },
+    {
+      "title": "A very controversial affair: Hayek, 'Unlimited' Democracy, and the Pinochet Junta",
+      "official": "https://bookstore.ufm.edu/libros/a-companion-to-f-a-hayek/",
+      "official_label": "Publisher"
+    },
+    {
+      "title": "Elinor Ostrom's Exploration of Self-governance",
+      "official": "https://doi.org/10.5040/9798216430452.ch-006",
+      "official_label": "Publisher",
+      "free": "https://www.econlib.org/library/columns/y2024/tarkoselfgovernance.html",
+      "free_label": "Related article"
+    },
+    {
+      "title": "Economic Efficiency and the Quest for a More Just World",
+      "official": "https://doi.org/10.1007/978-3-031-39458-4_8",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4204935",
+      "abstract": "This paper revisits the debates about the meaning of economic efficiency, and the moral dilemmas associated with using Kaldor-Hicks efficiency or Pareto efficiency for policy analysis. I lay out the best case for efficiency as meta-value, and highlight that it still does not allow us to evade the need to account for conflict and violence. Contrary to many accounts, I argue that Pareto efficiency is a poor normative criterion, while, nonetheless, offering a valuable tool for positive institutional analysis. Pareto efficiency is important not because it tells us what we should do, but because it tells us why injustice persists and reform is often difficult. Kaldor-Hicks efficiency provides a better normative guideline, despite its known problems in terms of inter-personal utility comparisons. Using it as a guide, we can see why (a) we should protect federalism and further build a polycentric order of overlapping governments in which the movement of capital and people is easier; (b) why full-blown anarchy is probably not the ideal; and (c) why we should use auctions more (in particular quadratic voting) and electoral democracy less."
+    },
+    {
+      "title": "Polycentricity",
+      "official": "https://doi.org/10.4324/9780367808983-18",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4294066",
+      "abstract": "Polycentricity is a system of many inter-dependent but autonomous decision centers operating under an over-arching set of rules and norms that they themselves set up, monitor, and enforce. A decision center is part of the polycentric system (rather than an outsider that may be affected by the system's actions) if they are not only subjected to those over-arching rules and norms, but also have some say in their creation, monitoring, enforcement, and change. Polycentricity is an alternative both to hierarchical governance, where lower level decision makers have to obey commands from higher level centers and have little say about the rules imposed upon them from the top-down, and to anarchic (fragmented) governance, where no commonly accepted over-arching rules and norms exist. This paper provides an overview of the literature on polycentricity."
+    },
+    {
+      "title": "Elinor Ostrom as behavioral economist",
+      "official": "https://doi.org/10.1017/9781788211253.004",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3739912",
+      "abstract": "Similar to fellow Nobelists Vernon Smith and Richard Thaler, Elinor Ostrom has emphasized not just our cognitive limits, but also the institutions that people create to overcome them. But, while Vernon Smith or Thaler still focus primarily on private choices, and the institutions within which such choices happen, e.g. private financial or health choices, Elinor Ostrom has expanded the realm of inquiry by exploring how bounded rationality also enters the picture in collective action problems. The fact that Elinor Ostrom is primarily interested in collective action, rather than private individual action, has also led her to a different perspective on the limits of rational choice models. For Ostrom, the simplistic rational choice collective action model, as developed in Mancur Olson's Logic of Collective Action, leads to wrong predictions about the conditions under which collective action happens (or doesn't happen), and, furthermore, biases the analysis in favor of paternalistic solutions for solving collective action problem, as illustrated in Hardin's analysis of the tragedy of the commons. The result of Ostrom's analysis is a richer concept of rational choice, which simultaneously (a) accepts that individuals will act opportunistically, possibly undermining collective action, and (b) acknowledges the capacities of groups to take advantage of richer behavioral features, like altruistic punishment, fairness, group loyalty, and intrinsic preferences, in order to enable self-governing collective action. This richer concept of human behavior also raises additional concerns about the problems of hierarchical paternalistic proposals, showing that tyranny and oppression can be even more robust than accounted for by the simple rational choice model, particularly when we consider group loyalty."
+    },
+    {
+      "title": "The comparative assessment of communist and post-communist system performance and human wellbeing: Challenges and insights from in-depth case study approaches",
+      "official": "https://doi.org/10.1515/9789633864067-006",
+      "official_label": "Publisher"
+    },
+    {
+      "title": "Open-sourcing civil society",
+      "official": "https://doi.org/10.1007/978-3-030-34937-0_10",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3387154",
+      "abstract": "What role does civil society play in managing the effects of creative destruction? What are the prospects of open-source social networks? Can new technologies like the blockchain enable the rebirth of mutual aid societies? I argue that we can draw broad lessons about how to build communities in the internet era from the successful operation of open-source projects. Open source is successful because of a technological infrastructure that enables people to interact in particularly productive ways. I discuss the limits of open source and ask whether the same kind of infrastructure can be adapted for social purposes, and for expanding the operation of non-profits."
+    },
+    {
+      "title": "Institutional complexity and the public choice analysis of feasible policy changes",
+      "official": "https://www.mercatus.org/hayekprogram/research/books/ostroms-tensions",
+      "official_label": "Book chapter"
+    },
+    {
+      "title": "Faustian bargains: Power-sharing, constitutions, and the practice of polycentricity",
+      "official": "https://doi.org/10.1017/9781108325721.011",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3288307",
+      "abstract": "We explore how different processes of constitution formation involve tradeoffs between exclusion, stability, and commitment, as institutional arrangements are devised for managing cooperation, competition, and conflicts among independent decision-making centers. We build upon John Searle's institutional theory and explain how it helps us better understand Vincent Ostrom's idea of a 'Faustian bargain', in which individuals and small-scale organizations give up some of their autonomy to higher level governments in the hope of capturing various economies of scale benefits, while trying to avoid enabling top-down abuses of power. Searle's theory also allows us to better model the formal and informal processes of institutional change. We explore these challenges of constitution formation and power sharing among centers of decision making using two examples: New York City watersheds, in which power-sharing occurs at different levels, between the city government, counties, towns and villages, the state of NY; and the post-civil war situation in Somalia, in which leaders of different ethnic groups built agreements and eventually introduced democracy."
+    },
+    {
+      "title": "The evolution of governance structures in a polycentric system",
+      "official": "https://doi.org/10.4337/9781782549598.00025",
+      "abstract": "The Tiebout competition model is often criticized for its unrealistic assumptions. We develop an imperfect Tiebout competition model in which households have no information about other jurisdictions (moving decisions are blind), and local jurisdictions operate as revenue-maximizing Leviathans. We show that, even under such harsh assumptions, jurisdictions will not increase taxes without also increasing the quality of their public services. The model also opens the door for understanding various possible vicious spirals, e.g. as a result of factor prices shocks, co-production problems, and income-based sorting. We also show that, in general, the model does not lead to the calculus of consent optimum, which opens the possibility for conceptualizing which constitutional rules would tend to constrain the system to evolve towards optimum levels of centralization or decentralization across all public issues. Last but not least, because the model involves positive moving costs, we explain the origins of voice, as an alternative to exit. When people do not engage in exit, either because they still hold up hope that public services will improve or because they do not have the resources to move, they increase their involvement in other activities such as voice and co-production."
+    },
+    {
+      "title": "Firm internationalization in transition economic systems: Insights from a Romanian case study",
+      "official": "https://doi.org/10.4337/9781783474707.00014",
+      "official_label": "Publisher"
+    },
+    {
+      "title": "Romania: Impressive short-term improvisation, continuing long-term structural problems",
+      "official": "https://www.martenscentre.eu/publication/from-reform-to-growth-managing-the-economic-crisis-in-europe/",
+      "official_label": "Book chapter"
+    },
+    {
+      "title": "Elinor Ostrom's life and work",
+      "official": "https://iea.org.uk/publications/research/the-future-of-the-commons-beyond-market-failure-and-government-regulation",
+      "official_label": "Publisher",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2267381",
+      "free": "https://iea.org.uk/sites/default/files/publications/files/IEA%20Future%20of%20the%20Commons%20web%2029-1.10.12.pdf",
+      "free_label": "Free PDF"
+    },
+    {
+      "title": "Polycentric Financial Governance: A Theory of Financial Resilience",
+      "official": "https://www.mercatus.org/publications/governing-financial-system-fiscal-resilience",
+      "official_label": "Report",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3084352",
+      "abstract": "We develop a theory of financial stability based on insights from the literature on polycentric governance and institutional resilience. We contend that top-down regulatory approaches to achieving financial stability will prove ineffective, due to various knowledge and incentive problems. In contrast, a polycentric banking system contains an evolved and mutually compatible set of overlapping rules that align incentives and generate knowledge, promoting financial stability. In short, bottom-up approaches to financial stability are institutionally resilient; top-down approaches are not. We conclude our analysis by framing our contribution in light of Nobel laureate E. Ostrom's 'design principles' for robust governance institutions."
+    },
+    {
+      "title": "Crony capitalism",
+      "official": "https://ideas.repec.org/a/ces/ifodic/v13y2015i03p27-32.html",
+      "official_label": "Report record",
+      "free": "https://www.ifo.de/DocDL/dice-report-2015-3_Tarko-Aligica_October.pdf",
+      "free_label": "Free PDF"
+    },
+    {
+      "title": "Toward a Political Economy of the Commons: Simple Rules for Sustainability",
+      "official": "https://www.independent.org/tir/2023-fall/towards-a-political-economy-of-the-commons/",
+      "official_label": "Free review"
+    },
+    {
+      "title": "F.A. Hayek and the Epistemology of Politics: The Curious Task of Economics",
+      "official": "https://doi.org/10.1007/s11127-021-00909-7"
+    },
+    {
+      "title": "Local Accountability and National Coordination in Fiscal Federalism",
+      "official": "https://doi.org/10.1093/publius/pjaa041"
+    },
+    {
+      "title": "Panarchy: Political Theories of Non-Territorial States",
+      "official": "https://www.independent.org/tir/2017-fall/panarchy/",
+      "official_label": "Free review"
+    },
+    {
+      "title": "Advanced Introduction to the Austrian School of Economics",
+      "official": "https://www.independent.org/tir/2016-spring/advanced-introduction-to-the-austrian-school-of-economics/",
+      "official_label": "Free review"
+    },
+    {
+      "title": "The Clash of Economic Ideas: The Great Policy Debates and Experiments of the Past Hundred Years",
+      "official": "https://iea.org.uk/blog/reviewed-the-clash-of-economic-ideas",
+      "official_label": "Free review"
+    },
+    {
+      "title": "Mark Pennington's Robust Political Economy: Classical Liberalism and the Future of Public Policy",
+      "official": "https://doi.org/10.1007/s11138-013-0204-1",
+      "ssrn": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2209552"
+    }
+  ],
+  "popular_writings": [
+    {
+      "title": "Is Capitalism Making Us Lonely?",
+      "outlet": "EconLib",
+      "date": "September 1, 2025",
+      "year": "2025",
+      "url": "https://www.econlib.org/library/columns/y2025/tarkolonely.html"
+    },
+    {
+      "title": "Self-Governance As Co-Production of Rules",
+      "outlet": "EconLib",
+      "date": "June 3, 2024",
+      "year": "2024",
+      "url": "https://www.econlib.org/library/columns/y2024/tarkoselfgovernance.html"
+    },
+    {
+      "title": "Early Admission",
+      "outlet": "Discourse Magazine",
+      "date": "July 6, 2020",
+      "year": "2020",
+      "url": "https://www.discoursemagazine.com/p/early-admission",
+      "subtitle": "The best way to boost falling college enrollment is to let excellent high school students in early"
+    }
+  ]
+}

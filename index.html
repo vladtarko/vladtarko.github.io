@@ -1,0 +1,2052 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vlad Tarko | Associate Professor</title>
+    <script>
+        (function () {
+            try {
+                var themes = ['midnight', 'obsidian', 'dracula', 'monokai', 'nord', 'gruvbox', 'catppuccin', 'terminal', 'blueprint', 'paper', 'swiss', 'cyberpunk', 'clippings', 'bordeaux'];
+                var savedTheme = localStorage.getItem('tarko-theme');
+                if (savedTheme && themes.indexOf(savedTheme) !== -1) {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                }
+            } catch (error) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="themes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Vlad Tarko</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#teaching" class="nav-link">Teaching</a></li>
+                <li><a href="#talks" class="nav-link">Talks</a></li>
+                <li><a href="#awards" class="nav-link">Awards</a></li>
+                <li><a href="#collaborators" class="nav-link">Collaborators</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+            </ul>
+            <div class="nav-controls">
+                <label class="theme-picker" for="theme-select">
+                    <span class="theme-picker-label">Theme</span>
+                    <select id="theme-select" aria-label="Choose website theme">
+                        <option value="midnight">Midnight</option>
+                        <option value="obsidian">Obsidian</option>
+                        <option value="dracula">Dracula</option>
+                        <option value="monokai">Monokai</option>
+                        <option value="nord">Nord</option>
+                        <option value="gruvbox">Gruvbox</option>
+                        <option value="catppuccin">Catppuccin</option>
+                        <option value="terminal">Terminal</option>
+                        <option value="blueprint">Blueprint</option>
+                        <option value="paper">Paper</option>
+                        <option value="swiss">Swiss</option>
+                        <option value="cyberpunk">Cyberpunk</option>
+                        <option value="clippings">Clippings</option>
+                        <option value="bordeaux">Bordeaux</option>
+                    </select>
+                </label>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Vlad Tarko</h1>
+                    <p class="hero-subtitle">Associate Professor of Political Economy and Moral Science</p>
+                    <p class="hero-affiliation">University of Arizona</p>
+                    <div class="hero-contact">
+                        <a href="mailto:vladtarko@arizona.edu" class="contact-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            vladtarko@arizona.edu
+                        </a>
+                        <a href="https://github.com/vladtarko" target="_blank" rel="noopener" class="contact-link social-link" aria-label="GitHub: @vladtarko" title="GitHub: @vladtarko">
+                            <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                        </a>
+                        <a href="https://twitter.com/vladtarko" target="_blank" rel="noopener" class="contact-link social-link" aria-label="Twitter: @vladtarko" title="Twitter: @vladtarko">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://mas.to/@vladtarko" target="_blank" rel="me noopener" class="contact-link social-link" aria-label="Mastodon: @vladtarko@mas.to" title="Mastodon: @vladtarko@mas.to">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 13.913c-.293 1.507-2.623 3.155-5.288 3.472-1.393.166-2.765.319-4.227.252-2.39-.11-4.276-.57-4.276-.57 0 .232.014.454.043.663.309 2.343 2.322 2.484 4.23 2.55 1.925.066 3.638-.475 3.638-.475l.08 1.76s-1.345.723-3.742.856c-1.322.073-2.963-.033-4.874-.54-4.143-1.099-4.855-5.514-4.964-9.996-.033-1.33-.013-2.583-.013-3.63 0-4.578 3-5.919 3-5.919C5.973 1.172 8.265.5 10.65.45h.06c2.386.05 4.678.722 6.61 1.881 0 0 3 1.341 3 5.92 0 0 .038 3.38-.74 5.662zm-3.03-5.41c0-1.13-.29-2.03-.87-2.692-.6-.662-1.38-.996-2.35-.996-1.12 0-1.97.43-2.53 1.29l-.55.92-.55-.92c-.56-.86-1.41-1.29-2.53-1.29-.97 0-1.75.334-2.35.996-.58.662-.87 1.562-.87 2.691v5.51h2.39V8.7c0-1.13.48-1.71 1.43-1.71 1.05 0 1.58.68 1.58 2.03v2.94h2.38V9.02c0-1.35.53-2.03 1.58-2.03.95 0 1.43.58 1.43 1.71v4.81h2.39z"/></svg>
+                        </a>
+                        <a href="https://bsky.app/profile/vladtarko.bsky.social" target="_blank" rel="me noopener" class="contact-link social-link" aria-label="Bluesky: @vladtarko.bsky.social" title="Bluesky: @vladtarko.bsky.social">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.81 9.498 7.823 4.308 4.557-5.073 1.082-6.498-2.83-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+                        </a>
+                    </div>
+                    <div class="hero-links">
+                        <a href="#publications" class="btn btn-primary">Publications</a>
+                        <a href="Tarko-CV.pdf" class="btn btn-secondary" target="_blank">Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="img/vlad.jpg" alt="Vlad Tarko" class="profile-photo">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll down">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <!-- BEGIN GENERATED: about -->
+            <div class="about-grid">
+                <div class="about-main">
+                    <p>I am an Associate Professor in the <a href="https://ppel.arizona.edu/" target="_blank" rel="noopener">Department of Political Economy and Moral Science</a> at the <a href="https://www.arizona.edu/" target="_blank" rel="noopener">University of Arizona</a>, where I also serve as Director of Graduate Studies in the Philosophy, Politics, and Economics (PPE) program. I have previously been the Department Head.</p>
+                    <p>I’ve previously been assistant professor of economics at Dickinson College from 2015 to 2019. I received my Ph.D. in Economics from <a href="https://www.gmu.edu/" target="_blank" rel="noopener">George Mason University</a> in 2015, where I was a PhD Fellow at the <a href="https://www.mercatus.org/" target="_blank" rel="noopener">Mercatus Center</a> and winner of the Israel M. Kirzner Award for Outstanding Dissertation in Austrian Economics. I have a physics bachelor degree (2003) and a plasma physics master degree (2005). I have worked at the Center for Institutional Analysis and Development in Bucharest, Romania for five years (2007-2011), and as a science and technology editor at Softpedia in 2006, where I've written hundreds of daily articles.</p>
+                    <p><img src="img/books.png" alt="" loading="lazy"></p>
+                    <p>My latest book is <a href="https://www.amazon.com/Understanding-Capitalism-Introduction-Political-Economy/dp/1509548181" target="_blank" rel="noopener">Understanding Capitalism: An Introduction to Political Economy</a> (Polity Press 2026), and I’m in the process of finishing <em>The Allure of the Liberal Dictator</em> (under contract with Cambridge University Press), co-authored with Andrew Farrant. I am also co-editing <em>The Elgar Companion to PPE</em> (under contract with Elgar Publishing) with Chad Van Schoelandt, which is focused on exploring the frontier research agenda in PPE.</p>
+                    <p>I have previously published <a href="https://www.amazon.com/Elinor-Ostrom-Intellectual-Vlad-Tarko/dp/1783485892" target="_blank" rel="noopener">Elinor Ostrom: An Intellectual Biography</a> (Rowman &amp; Littlefield International, 2016), and co-authored a book on the classical liberal perspective on the role of public administration in relation to markets and democratic politics (Oxford University Press, 2019).</p>
+                    <h3>Research interests</h3>
+                    <p>Broadly speaking, my main research interests are in political economy, institutional economics, varieties of capitalism, entrepreneurship, and history of economic thought.</p>
+                    <p>Most of my work falls mainly in two larger research projects: (1) The political economy and institutional theory of polycentric governance, with a focus on the question of resilience. (2) The comparative evaluation of the performance of capitalist systems, and the analysis of the regulatory regimes and public administration.</p>
+                    <p>I have published papers in <em>American Political Science Review</em>, <em>Governance</em>, <em>Business and Politics</em>, <em>Southern Economic Journal</em>, <em>Journal of Economic Behavior &amp; Organization</em>, <em>Kyklos</em>, <em>Public Choice</em>, <em>Constitutional Political Economy</em>, <em>Journal of Institutional Economics</em>, <em>Comparative Economic Studies</em>, <em>Social Philosophy &amp; Policy</em>, <em>Review of Austrian Economics</em>, <em>Journal of Economic Methodology</em>, and others.</p>
+                    <h3>Fields of Specialization</h3>
+                    <div class="tag-list">
+                        <span class="tag">Institutional Economics</span>
+                        <span class="tag">Comparative Economic Systems</span>
+                        <span class="tag">Entrepreneurship</span>
+                        <span class="tag">Public Choice</span>
+                        <span class="tag">History of Economic Thought</span>
+                    </div>
+                </div>
+                <div class="about-sidebar">
+                    <div class="info-card">
+                        <h3>Current Position</h3>
+                        <p><strong>Associate Professor</strong> (tenured)</p>
+                        <p>University of Arizona</p>
+                        <p>Department of Political Economy and Moral Science</p>
+                        <p>July 2021 – present</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Administrative Roles</h3>
+                        <p><strong>Director of Graduate Studies</strong></p>
+                        <p>August 2023 – Present</p>
+                        <p><strong>Department Head</strong></p>
+                        <p>October 2020 – July 2023</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Contact</h3>
+                        <p>Social Science Bldg.</p>
+                        <p>Tucson, Arizona</p>
+                        <p><a href="mailto:vladtarko@arizona.edu">vladtarko@arizona.edu</a></p>
+                        <p><a href="mailto:vladtarko@gmail.com">vladtarko@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+            <!-- END GENERATED: about -->
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            
+            <div class="pub-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="book">Books</button>
+                <button class="filter-btn" data-filter="article">Articles</button>
+                <button class="filter-btn" data-filter="chapter">Chapters</button>
+                <button class="filter-btn" data-filter="report">Reports</button>
+                <button class="filter-btn" data-filter="review">Book reviews</button>
+                <button class="filter-btn" data-filter="popular">Popular writing</button>
+            </div>
+
+            <!-- BEGIN GENERATED: publications -->
+            <div class="publications-list">
+                <h3 class="pub-category">Books (Author)</h3>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">Forthcoming</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Allure of the Liberal Dictator: Hayek, Friedman, Samuelson, and Buchanan on the Political Economy of Slippery Slopes</p>
+                        <p class="pub-details">under contract with Cambridge University Press (co-authored with Andrew Farrant).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/allure-of-the-liberal-dictator.html">Book page</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Understanding Capitalism: An Introduction to Political Economy</p>
+                        <p class="pub-details">Polity Press, 2026.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/understanding-capitalism.html">Book page</a>
+                            <a class="pub-link" href="https://www.wiley.com/en-gb/understanding-capitalism-an-introduction-to-political-economy-p-9781509548187" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.amazon.com/Understanding-Capitalism-Introduction-Political-Economy/dp/1509548181" target="_blank" rel="noopener">Amazon</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Public Governance and the Classical Liberal Perspective: Modern Political Economy Foundations</p>
+                        <p class="pub-details">Oxford University Press, 2019 (co-authored with Paul Dragos Aligica and Peter Boettke).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/public-governance.html">Book page</a>
+                            <a class="pub-link" href="https://doi.org/10.1093/oso/9780190267032.001.0001" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.amazon.com/Public-Governance-Classical-Liberal-Perspective-Foundations/dp/0190267038" target="_blank" rel="noopener">Amazon</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">2017</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Elinor Ostrom: An Intellectual Biography</p>
+                        <p class="pub-details">Rowman &amp; Littlefield, 2017. Translated to Spanish as <em>Elinor Ostrom: Una biografía intelectual</em> by Alvaro Vergara, Faro Universidad del Desarrollo, Santiago, Chile, 2024.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/elinor-ostrom-biography.html">Book page</a>
+                            <a class="pub-link" href="https://doi.org/10.5040/9798881812829" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.amazon.com/Elinor-Ostrom-Intellectual-Vlad-Tarko/dp/1783485892" target="_blank" rel="noopener">Amazon</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Capitalist Alternatives: Models, Taxonomies, Scenarios</p>
+                        <p class="pub-details">Routledge, 2015, "Advances in International Political Economy" series (co-authored with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/capitalist-alternatives.html">Book page</a>
+                            <a class="pub-link" href="https://doi.org/10.4324/9781315764580" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.amazon.com/Capitalist-Alternatives-Taxonomies-Scenarios-International/dp/1138789844/" target="_blank" rel="noopener">Amazon</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Books (Editor)</h3>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">Forthcoming</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Elgar Companion to Philosophy, Politics, and Economics</p>
+                        <p class="pub-details">under contract with Edward Elgar Publishing (co-editor with Chad Van Schoelandt).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://murphy.tulane.edu/people/vlad-tarko" target="_blank" rel="noopener">Project details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="book">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Elinor Ostrom and the Bloomington School: Building a New Approach to Policy and the Social Sciences</p>
+                        <p class="pub-details">Agenda Publishing (UK) / McGill-Queen's University Press (US and Canada), 2021 (co-editor with Jayme Lemke).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="books/bloomington-school-in-context.html">Book page</a>
+                            <a class="pub-link" href="https://doi.org/10.1017/9781788211253" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.amazon.com/Elinor-Ostrom-Bloomington-School-Building/dp/0228004152/" target="_blank" rel="noopener">Amazon</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Peer-Reviewed Journal Articles</h3>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Coordination without Consensus: Interoperability as a Foundation of Polycentric Governance</p>
+                        <p class="pub-details">(2026) <em>Journal of Institutional Economics</em> (co-authored with Paul Aligica and Aylon Manor), 22, online first.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/S1744137426100903" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/coordination-without-consensus-interoperability-as-a-foundation-for-polycentricity/82E08BCA9FD9FD6131C3267703EA22AA" target="_blank" rel="noopener">Open access</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper explores the concept of interoperability as a fundamental principle in polycentric governance systems, challenging the primacy of overarching rules in maintaining order and coordination. We argue that interoperability offers a more flexible and practical approach to managing complex, heterogeneous governance landscapes. Drawing on insights from institutional economics, network analysis, and Hayekian social theory, we develop a conceptual framework for understanding interoperability in polycentric systems. By prioritizing functional compatibility over consensus, interoperability enables even more diverse governance entities to cooperate effectively without requiring overarching rules or objectives. This reframing of polycentricity opens new avenues for designing adaptive, resilient governance frameworks capable of addressing the challenges of deep social heterogeneity and rapid change.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentric Status Contests</p>
+                        <p class="pub-details">(2026) <em>Journal of Economic Behavior &amp; Organization</em>, 241: 107405</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1016/j.jebo.2025.107405" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5394466" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>As societies become richer, and basic needs are satisfied, zero-sum positional contests gain more prominence, while the regular positive-sum benefits of markets subside in the background. As long argued by Hirsch, Frank and others, the institutions for managing resource scarcity and spurring economic growth, i.e. the institutions of capitalism, may not be particularly well-suited for managing the type of scarcity associated with positional goods. The long-term equilibrium of rich societies may not be as peaceful as many assume if they become overrun by status competitions. This paper provides a typology of positional goods, explaining why some positional competitions are worse than others, and a rent-seeking model of the supply response to positional goods&#x27; price changes. The model leads to surprisingly optimistic predictions: markets tend to fragment the worst kinds of positional goods into competing hierarchies of status, tend to dissipate and eliminate some positional goods, and tend to turn the most damaging status competitions into more beneficial prestige competitions. Government interventions, by contrast, often attempt to prop-up monopolistic status hierarchies.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Make Liberalism An Intellectual Adventure Again: The Evolution of Hayek's Understanding of Political Freedom</p>
+                        <p class="pub-details">(2026) <em>Cosmos &amp; Taxis</em> 14(3/4):8-26.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://cosmosandtaxis.org/ct-1434-2/" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://cosmosandtaxis.org/wp-content/uploads/2026/03/Tarko_CT_Vol14_Iss_3_4.pdf" target="_blank" rel="noopener">Free PDF</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The paper tracks the evolution of Hayek&#x27;s understanding of political freedom from The Road to Serfdom to The Constitution of Liberty. Hayek&#x27;s thinking about the nature of rule of law changes as he adopts an evolutionary view on common law, replacing his previous position in terms of the idea of Reichstaat. His concept of personal freedom also changes from one focused on a quantitative concept of freedom of choice and opportunity to a concept of psychological autonomy. This idea of autonomy is related to supporting an unlimited form of entrepreneurial creativity, unconstrained by precautionary social costs arguments. This conceptual transition from freedom of choice to autonomy is also related to Hayek&#x27;s views about the limits of using negative freedom as a foundation for liberalism. Hayek is looking for a concept of freedom that can be maximized unconditionally, rather than merely for a presumption of liberty (as in Adam Smith) that can be overruled by ever-expanding welfare and social justice concerns. He sees autonomy as providing the intellectual underpinning for what rule of law must be, and as the criterion for constraining democracy—a foundation for what he calls &#x27;truly liberal radicalism&#x27;.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Future of Meaningful Work</p>
+                        <p class="pub-details">(2026) <em>Cosmos &amp; Taxis</em> 14(5/6):63-74.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://cosmosandtaxis.org/ct-1456/" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377006" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper explores the ways in which capitalism both enables and frustrates individualism and the pursuit of self-realization. I discuss the tensions between personal authenticity and the pursuit of well-paying jobs, and the claim that the best way of dealing with the increased uncertainty caused by economic disruption is the more wide-spread adoption and teaching of Sarasvathy&#x27;s entrepreneurial mindset.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Who Is to Put the Bell on the Cat? New Evidence on James M. Buchanan's Early 1980s Involvement with Pinochet's Chile</p>
+                        <p class="pub-details">(2024) <em>Southern Economic Journal</em> 91(2): 590-604 (with Andrew Farrant).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1002/soej.12717" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Although Milton Friedman&#x27;s mid-1970s involvement with Pinochet&#x27;s Chile has generated much controversy, the claim that James M. Buchanan was similarly eager to provide Pinochet&#x27;s military dictatorship with early 1980s policy advice is increasingly reported as an established fact in the vast scholarly literature on neoliberalism. This article invokes a wealth of previously ignored primary source material that sheds significant new light on Buchanan&#x27;s early 1980s involvement with Chile. In particular, we evaluate whether Buchanan&#x27;s May 1980 visit to Chile was an integral part of the Pinochet junta&#x27;s late 1970s and early 1980s efforts to draft a new constitution. Similarly, we evaluate whether Buchanan&#x27;s ideas had any significant influence on the views of Pedro Ibáñez and Carlos Cáceres (the most anti-democratic members of Pinochet&#x27;s Council of State and the primary hosts of Buchanan&#x27;s May 1980 visit to Chile). Finally, we shed important new light on Buchanan&#x27;s participation in the highly controversial late 1981 Mont Pèlerin Society meeting in Chile.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2023</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Kirzner at 50: Putting Competition Back in <em>Competition and Entrepreneurship</em></p>
+                        <p class="pub-details">(2023) <em>Academy of Management Papers and Proceedings</em> 2023 (1) (with Brian Albrecht, Per L. Bylund, Walter J. Ferrier, Mark D. Packard, and Peter G. Klein).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.5465/AMPROC.2023.18917symposium" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Israel Kirzner&#x27;s &#x27;Competition and Entrepreneurship&#x27; was published fifty years ago this year. In that half-century, many scholars in entrepreneurship and strategic management have built on and criticized his conception of the entrepreneur. However, Kirzner himself saw the work as an explanation of the nature of competition and the entrepreneur&#x27;s role in the competitive market process. The panel will discuss the role of competition in Kirzner&#x27;s work and what that means for management and strategy scholars today. More importantly, the panel will discuss what we know today about the nature of competition that Kirzner missed and what Kirzner knew that subsequent scholars have yet to appreciate. Kirzner was responding to a structure-conduct-performance paradigm within industrial organization and an Arrow-Debreu general equilibrium model, both of which dominated economics research in the 1960s and 1970s. Today, research connected to Kirzner&#x27;s ideas is quite different and spans many more fields. Game theory, evolutionary theory, and simulations are much more prevalent in economics journals. Empirical and policy research is much more micro and digs into the details of how firms and markets organize. Strategy and entrepreneurship scholars increasingly emphasize time, process, uncertainty and judgment, dynamic competition, temporary advantage, and Schumpeterian evolution. With these developments in mind, the panel will discuss the following questions and more: How has our understanding of competition grown since 1973? In which ways did Kirzner anticipate subsequent research that moved away from static general equilibrium theorizing? What insights did Kirzner contribute that we haven&#x27;t incorporated yet?</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2023</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Classical Liberalism in Romania, Past and Present</p>
+                        <p class="pub-details">(2023) <em>Econ Journal Watch</em> 20(1): 85–138 (with Radu Nechita). Also included in <em>Classical Liberalism by Country, Volume III</em> (Fraser Institute, 2023).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://econjwatch.org/articles/classical-liberalism-in-romania-past-and-present" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://econjwatch.org/file_download/1258/NechitaTarkoMar2023.pdf" target="_blank" rel="noopener">Free PDF</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>From its beginnings in the 19th century to the present day, liberalism in Romania has been closely linked with efforts to integrate Romania within Western European culture and politics. The movement was originally oriented primarily against foreign dominating powers (the Ottoman Empire, Austro-Hungary, and Russia) and their local agents, rather than against the Romanian government as a vector of oppression. The main objective of the liberal movement has been to build and control a &#x27;national state&#x27; that would then pursue modernization and institutional reform. After the fall of the communist regime, the classical-liberal tradition had to be rediscovered and even rebuilt.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2022</div>
+                    <div class="pub-content">
+                        <p class="pub-title">International Regulatory Diversity Over 50 Years: Political Entrepreneurship within Fiscal Constraints</p>
+                        <p class="pub-details">(2022) <em>Public Choice</em> 193(1): 79–108 (with Ryan Safner).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11127-022-01011-2" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3894687" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Over the last 50 years, economic freedom in modern capitalist democracies has increased although the regulatory state has expanded considerably, resulting in the paradox of “freer markets, more rules” (Vogel, 1996). We provide a hierarchical cluster analysis of the policy trajectories of OECD countries over the last 50 years, as well as a theoretical framework that builds on Stigler&#x27;s (1971) theory of economic regulation. Our findings suggest that these developments are not the result of ideological narratives such as “neoliberalism,” but instead we confirm some claims from the “varieties of capitalism” and “regulatory capitalism” literatures using independent methods. Our approach is better able to explain the diversity of regulatory regimes across countries than existing approaches that focus on either national patterns or policy sectors, and we also provide a fuller account of government crowding-out and crowding-in effects across the entire structure of production.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Simple Rules for a More Inclusive Economy</p>
+                        <p class="pub-details">(2021) <em>European Journal of Law and Economics</em> 52: 229–249.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s10657-020-09674-2" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3541213" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper explores some of the reasons why capitalism experiences periodic crises of legitimacy and asks whether Richard Epstein&#x27;s “simple rules” heuristic can help. The current legitimacy problem is exacerbated by the fact that we are also in a low growth situation. This means that some policy instruments that could have been used to increase legitimacy may no longer be available. The “simple rules” heuristic can help as a guide to reforms that would simultaneously address the legitimacy problem, while avoiding making the growth problem worse.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Self-governance, Robust Political Economy, and the Reform of Public Administration</p>
+                        <p class="pub-details">(2021) <em>Social Philosophy &amp; Policy</em> 38(1): 170-197.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/S0265052521000273" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3483774" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This essay explains how to use the calculus of consent framework to think more rigorously about self-governance, and applies this framework to the issue of evaluating federal regulatory agencies. Robust political economy is the idea that institutions should be designed to work well even under weak assumptions about decision-makers&#x27; knowledge and benevolence. I show how the calculus of consent can be used to analyze both incentives and knowledge problems. The calculus is simultaneously a theory of self-governance and a tool for robust political economy analysis. Applying this framework to the case of public administration leads to the conclusion that private goods (such as medicine) tend to be over-regulated, public goods tend to be under-regulated (such as enabling too much pollution), and regulatory agencies tend to be over-centralized (and should in most cases either be replaced with certification markets or moved to state level).</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Special Economic Zones and Liberalization Avalanches</p>
+                        <p class="pub-details">(2021) <em>Journal of Entrepreneurship and Public Policy</em> 10(1): 120-139 (with Lotta Moberg).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1108/JEPP-01-2021-0008" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2352520" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Purpose The purpose of this study is to show under what conditions a special economic zone will succeed at spurring development and at sparking broader liberalization. Design/methodology/approach The authors use a combination of formal modeling and case studies. Findings Most special economic zones fail because of rent-seeking. Successful zones create positive economic and political externalities to other regions. Credible reforms are associated with turning the opposition to the zones into supporters, as a consequence to the positive externalities. Originality/value The authors add heterogeneity to the model of political elite dynamics, which leads to significant enhancements of the model and removes the pro-centralization bias of the Blanchard and Shleifer&#x27;s (2001) model. They also criticize Weingast&#x27;s federalism model as applied to China. Success of China is explained by a different mechanism, which we put forth in this paper.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2020</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Understanding Post-Communist Transitions</p>
+                        <p class="pub-details">(2020), <em>Review of Austrian Economics</em> 33(1): 163–186.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11138-019-00452-1" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The economic literature about the post-communist transition focused primarily on the debate between gradualism and “shock therapy”, and on issues such as prices liberalization, privatization, and macroeconomic stability. Some other factors, emphasized mainly by Austrian economics, were generally given less prominence, although, in retrospect, they were no less important. These include the difficulties of reallocating heterogeneous physical and human capital, the institutions underpinning foreign investment and financial markets, democracy understood as a collective learning process, the importance of civil society, and the threat of populism.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Governing the Banking System: An Assessment of Resilience Based on Elinor Ostrom's Design Principles</p>
+                        <p class="pub-details">(2019) <em>Journal of Institutional Economics</em> 15(3): 505-519 (with Alex Salter). Finalist for the Elinor Ostrom Prize of the World Interdisciplinary Network for Institutional Research for best paper published in 2019.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/S1744137418000401" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3235752" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The problem of financial stability is political and institutional, rather than narrowly economic. To achieve a more resilient financial system, we need to pay attention to the incentives of actors who have the power to act discretionarily, and to the knowledge limitations of such actors in the face of substantial complexity and uncertainty. The literature on polycentric governance and institutional resilience provides key insights that the literature on financial stability has thus far neglected. We offer an analysis based on the “design principles” for robust governance institutions proposed by Nobel laureate Elinor Ostrom. We apply these principles to banking systems and explore under what conditions a banking system can be expected to discover rules that align private incentives with broader financial stability, and generate the necessary knowledge to govern such a complex system. This perspective challenges both “microprudential” and “macroprudential” approaches, which assume a monocentric financial and banking regulator.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Freedom of Association and Its Discontents: The <em>Calculus of Consent</em> and the Civil Rights Movement</p>
+                        <p class="pub-details">(2019), <em>Research in the History of Economic Thought and Methodology</em> 37B: 197-221 (with Santiago Gangotena).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1108/S0743-41542019000037B021" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3168593" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Does the classical liberal emphasis on freedom of association provide an intellectual cover for bigotry? We formulate this question in economic terms using James Buchanan&#x27;s economic approach to ethics, according to which moral values can be understood as preferences about other people&#x27;s behaviors. We discuss two possible market failures associated with freedom of association: inter-group externalities and Schelling-type emergent segregation. We show that the classical liberal position about freedom of association, as elaborated in Buchanan and Tullock&#x27;s Calculus of Consent, is fully equipped to deal with the first one, but not with the second. The progressive view that some preferences are so offensive that they should be dismissed rather than engaged or negotiated with can be reframed as an attempt to solve the emergent segregation problem, but it is vulnerable to political economy problems of its own, in particular to an inherent tendency to over-expand the meaning of “bigotry.”</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Efficiency of Regulatory Arbitrage</p>
+                        <p class="pub-details">(2019), <em>Public Choice</em> 181(1–2): 141–166 (with Andrew Farrant).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11127-018-00630-y" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3284144" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Classic public choice skepticism about the regulatory state, based on theories of rent-seeking, rent extraction and regulatory capture, is based on the unrealistic, and usually unstated, assumption of a monopolist regulator. In practice, the regulatory state is polycentric, involving numerous quasi-independent agencies with overlapping responsibilities. This has led to a more optimistic picture based on the idea of regulatory arbitrage: when firms can, to some extent, pick and choose their preferred regulator, regulatory agencies are constrained to deliver relatively efficient regulatory policies. In our view, this optimism is also unrealistic. We build a family of models that explores the possible regulatory outcomes, and use some aspects of Gordon Tullock&#x27;s critique of the common law as a conceptual foundation for the analysis of the efficiency of a polycentric regulatory system.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Escape from Europe: A Calculus of Consent Model of the Origins of Liberal Institutions in North American Colonies</p>
+                        <p class="pub-details">(2019), <em>Constitutional Political Economy</em> 30(1): 70–95 (with Kyle O'Donnell).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s10602-018-9264-3" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3199452" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The migration out of Europe and the establishment of North American colonies presents us with a great puzzle: why did the colonists establish democratic forms of governance? Considering that early democratic colonies appeared even before philosophical works such as those of Locke and Montesquieu were written, it is difficult to make the case that ideology was the driving factor. We show that the calculus of consent model proposed by Buchanan and Tullock (The calculus of consent, Liberty Fund, Indianapolis, 1962) offers a simple but subtle solution this puzzle. Because migrants formed much more homogeneous communities, and because, thanks to the large geographical expanse, the inter-jurisdictional externalities were small, the efficient level of consensus within each colony was much greater than in Europe, and the scope of efficient centralized decision-making was much smaller. Hence, a structure of decentralized democratic communities emerged as the efficient outcome.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">James M. Buchanan's 1981 visit to Chile: Knightian Democrat or Defender of the 'Devil's Fix'?</p>
+                        <p class="pub-details">(2019) <em>Review of Austrian Economics</em> 32(1): 1–20 (with Andrew Farrant).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11138-017-0410-3" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Nobel Prize winning economist James M. Buchanan has repeatedly argued that the “political economist should not act as if he or she were providing advice to a benevolent despot” (Boettke Constitutional Political Economy, 25, 110–124, 2014: 112), but an increasingly influential body of scholarship argues that Buchanan provided a wealth of early 1980s policy advice to Augusto Pinochet&#x27;s military dictatorship in Chile (e.g., Fischer 2009; Maclean 2017). In particular, Buchanan reportedly provided an analytical defense of military rule to a predominantly Chilean audience when he visited the country in late 1981. This paper draws upon largely ignored archival evidence from the Buchanan House Archives and Chilean primary source material to assess whether Buchanan provided a defense of Pinochet&#x27;s “capitalist fascism” (Samuelson 1983) or whether he defended democracy when he visited Chile in 1981. Aside from the importance of this for assessing Buchanan&#x27;s own legacy, his constitutional political economy arguments presented in Chile also provide an interesting and distinct perspective on the connection between democracy and growth, which remains highly relevant to current debates. Despite a general agreement about the desirability of democracy, the view that authoritarian regimes can spur “growth miracles”, or might even be a necessary stage in political-economic development, still has prominent supporters (e.g. Sachs 2012).</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2018</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Economic Development in a Rent-Seeking Society: Socialism, State Capitalism, and Crony Capitalism in Vietnam</p>
+                        <p class="pub-details">(2018), <em>Canadian Journal of Development Studies</em> 39(4): 481-499 (with Christine Ngo).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1080/02255189.2018.1467831" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://digitalcommons.bucknell.edu/cgi/viewcontent.cgi?article=2621&amp;context=fac_journ" target="_blank" rel="noopener">Free PDF</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This article explains Vietnam&#x27;s economic growth and industrial development despite the strong rent-seeking features of its economy. We employed three analytical rent-seeking models to assess three industries: textile-garment and telecommunications, both under a state capitalist system with varying degrees of state control, and the motorcycle industry developed in a crony capitalist manner. Our cross-industry analyses demonstrate how a developing country such as Vietnam overcomes pervasive rent seeking to achieve growth outcomes. Under conditions of controlled economic reform, the Vietnamese government managed rent seeking using various measures of state intervention coupled with gradual market openness in the industrial sectors.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2017</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentric Banking and Macroeconomic Stability</p>
+                        <p class="pub-details">(2017), <em>Business and Politics</em> 19(2): 365-395 (with Alex Salter).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/bap.2016.10" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2686368" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>We contribute to the post-crisis literature on macroeconomic stability by arguing that polycentric banking systems can better achieve stability than monocentric systems. Building on the theories of E. Ostrom, we engage the literature on free banking systems to show that these systems met the requirements of polycentric governance systems, and that the unintentional result of the underlying governance institutions was macroeconomic stability. In contrast, modern central banking, because it is monocentric, lacks important features regarding knowledge aggregation and incentive compatibility conducive to generating macroeconomic stability. We conclude by discussing various legal barriers that stand in the way of a transition from monetary monocentrism to monetary polycentrism.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2016</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Neoliberalism and Regulatory Capitalism: Exploring the 'Freer Markets More Rules' Puzzle</p>
+                        <p class="pub-details">(2016), <em>Academy of Management Proceedings</em> 2016(1):10072 (with Paul Dragos Aligica)</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.5465/ambpp.2016.10072abstract" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3042734" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Over the past four decades, across the OECD countries and beyond, we observe a simultaneous increase (a) in the number, the budgets, and the staffing of regulatory agencies, as well as the number of regulations, and (b) of economic liberalization as measured by economic freedom and doing business indices. This is the &#x27;freer markets, more rules&#x27; or &#x27;more capitalism, more regulations&#x27; puzzle. We use this puzzle as a window into the underlining mechanisms behind the complex regulatory developments in advanced democracies and transition economies. The neoliberal agenda of privatization and deregulation seems to have happened in a roundabout manner as a side-effect of regulatory capitalism, rather than by implementing the policy and institutional recommendations of authors like Hayek, Friedman and Buchanan.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2016</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Why Hayek Matters? The Epistemic Dimension of Comparative Institutional Analysis</p>
+                        <p class="pub-details">(2016), <em>Advances in Austrian Economics</em> 21: 163-185 (with Peter Boettke and Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1108/S1529-213420160000021006" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Hayek&#x27;s &#x27;Use of knowledge in society&#x27; is often misunderstood. Hayek&#x27;s point is not just that prices aggregate dispersed knowledge, but also that the knowledge embedded in prices would not exist absent the market process. Later, in The Constitution of Liberty, he argues that this same idea can also be applied to the study of political and collective choice phenomena. Democracy is not just about aggregating preferences. Absent the democratic process, the knowledge necessary to solve collective problems is not generated. We compare this perspective on democracy to Bryan Caplan&#x27;s and Helen Landemore&#x27;s theories, and we argue that Hayek&#x27;s account focused on &#x27;opinion falsification&#x27; is richer. Unlike Caplan or Landemore, who adopt a static perspective, Hayek is more interested in the long-term tendencies and feed-back mechanisms. For example, why do Western democracies seem to have gradually moved away from the most deleterious types of economic policies (such as price controls)? Hayek&#x27;s conjecture is that the democratic process itself is responsible for this. We connect Hayek&#x27;s conjecture about democracy to the broader argument made by Vincent Ostrom, who has claimed that public choice should study not just incentive structures, but also collective learning processes. We believe that this line of research, that is, comparative institutional analysis based on the collective learning capacities embedded in alternative institutional arrangements, merits a lot more attention than it has received so far. The question &#x27;Which collective choice arrangements have the best epistemic properties?&#x27; is one of the most important neglected questions in political economy.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentric Stakeholder Analysis: Corporate Governance and Corporate Social Responsibility under Value Heterogeneity</p>
+                        <p class="pub-details">(2015), <em>Academy of Management Proceedings</em> 2015 (1), 17539 (with Paul Dragos Aligica); winner of the Academy of Management, Social Issues in Management Division's Halloran Best Paper on History of CSR Award; also included in <em>Public Governance and the Classical Liberal Tradition</em>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.5465/ambpp.2015.17539abstract" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper presents a method of stakeholder analysis based on recent developments in the theory of polycentricity and co-production. A polycentric system of governance is a collection of heterogeneous decision centers acting independently, but under a common system of rules and/or norms limiting negative externalities and free riding, and the theory of co-production describes how the different stakeholders are involved in establishing these over-arching rules. We use this theory to model the interactions between different stakeholders of a corporation and the corporate management, providing a new perspective on the broad business case for corporate social responsibility (CSR). The Polycentric Stakeholder Analysis (PSA) framework accommodates stakeholders&#x27; heterogeneity of preferences, beliefs and values, and the complex nestedness of stakeholders&#x27; governance systems; it is realistic in capturing the imperfect rationality, limited information and potentially opportunistic behavior, while also preserving the key elements of the normative democratic ethos that drives CSR more broadly. We show how CSR managers can determine who the salient stakeholders are, without adopting unrealistic homogenizing assumptions about &#x27;hypernorms&#x27; or &#x27;integrative social contracts,&#x27; and we provide a simple public economics model, inspired by the calculus of consent, showing how to allocate CSR resources efficiently.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Challenge of Empirically Assessing the Effects of Constitutions</p>
+                        <p class="pub-details">(2015), <em>Journal of Economic Methodology</em> 22(1): 46-76.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1080/1350178X.2014.1003580" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2927832" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Mutually supporting methodologies are necessary for building a convincing case establishing a particular effect. Strengths and weaknesses of four empirical methods are discussed. Econometric methods quantify the relative importance of different factors and may assess the time frame over which constitutions matter, but have difficulties in dealing with nonlinear interactions among constitutional and cultural details. Cluster analysis can be a pre-requisite to other methods, and an analytic method in itself, useful for identifying the details that really matter and discovering surprising patterns in the data. I discuss the application of cluster analysis on the Comparative Constitutions Project database. Qualitative comparative analysis can reveal the hidden structure of interactions among different variables, but robustness checks are difficult to perform. Case studies are useful for distinguishing between rules-in-use and rules-in-form and for discovering important informal aspects. They can deal with complex nonlinearities well, but they are often hard to generalize.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentric Structure and Informal Norms: Competition and Coordination within the Scientific Community</p>
+                        <p class="pub-details">(2015), <em>Innovation: The European Journal of Social Science Research</em> 28(1): 63-80.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1080/13511610.2014.985194" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2519001" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The success of the scientific community challenges in many ways our theories of social cooperation and public goods production. It is a very large-scale, decentralized, international organization lacking any central management or a formalized legislative or rule-enforcement body. Even the entry/exclusion rules are lax and unclear. By many standards it should not work. But, instead, it is one of the most successful human endeavors of all time. This paper provides an updated institutionalist theory of how this community works, with an extended discussion of its informal norms, prestige mechanisms, decentralized resource allocation, and interactions with states and civil society. Second, the paper discusses the ways in which the scientific community can fail at its truth-seeking task as a result of distortions created by outside political pressure and interactions with self-interested funding sources arguing that, as long as the polycentric structure is kept in place and the informal norms are preserved, the distortions are likely to be minor.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Role of Ideas in Political Economy</p>
+                        <p class="pub-details">(2015), <em>Review of Austrian Economics</em> 28(1): 17-39.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11138-013-0246-4" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2350416" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The Austrian School of economics has gradually developed a coherent and unitary theory of social-political change melding together four elements: (1) praxeology as a universal and culture-invariant account of how a given structure of incentives generates outcomes, (2) ideas as a distinct realm from incentives and subjected to cultural evolution, (3) social and political entrepreneurs as self-interested drivers of institutional change constrained by knowledge problems, and (4) institutions understood as a complex mesh of formal rules and private governance mechanisms. The paper discusses the key elements of this theory and highlights the connections to public choice (especially the Virginia School) and new institutional economics (especially the Bloomington School). Two practical applications are explored: understanding the relative importance of intellectuals, public opinion, and rent-seeking in determining policies in advanced democracies; and the role of social entrepreneurship in development economics.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2014</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Crony Capitalism: Rent-Seeking, Institutions, and Ideology</p>
+                        <p class="pub-details">(2014), <em>Kyklos</em> 67(2): 156-176 (with Paul Dragos Aligica); also included in <em>Capitalist Alternatives</em>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1111/kykl.12048" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper elaborates the notion of “crony capitalism” and advances an innovative approach to the analysis of the phenomenon in case, seen as a type of rent-seeking society. The argument leads to a pioneering attempt to elaborate an original theory of crony capitalism as a sui generis system and with that end in view it combines three complementary perspectives: microeconomics (dealing with the basic economics of rent-seeking), institutional or structural (dealing with the specific structures and configurations of institutions, policies and processes via which rent seeking gets materialized), and ideological (dealing with the ideas, rhetoric, beliefs, doctrines and other forms of legitimization and justification of the specific policies and institutions). The paper identifies significant functional differences between crony capitalism in high-income and developing countries and advances a novel interpretation of the special nature of crony capitalism by focusing on the distinctive features of its ideological component.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2014</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Institutional Resilience and Economic Systems: Lessons from Elinor Ostrom's work</p>
+                        <p class="pub-details">(2014), <em>Comparative Economic Studies</em> 56: 52–76 (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1057/ces.2013.29" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Comparative economic systems literature deals extensively with `systemic functions&#x27; and `performance criteria&#x27; such as growth, efficiency and equity but rarely mentions the topic of resilience. This paper focusses on the issue of resilience while drawing several important lessons from the contributions in this respect of 2009 Nobel Prize in Economics co-recipient, Elinor Ostrom: The effects of alternative institutional arrangements and social norms as a source of both resilience and vulnerability; the problem of `highly optimized tolerance&#x27; to specific sources of uncertainty; polycentricity as a possible structural solution to sustainability problems. A key point is that resilience is more than mere `absorptive capacity&#x27; or `speed of recovery&#x27;: it depends on innovation and creative socio-cultural adaptations made possible by flexible and polycentric institutional processes. That has important implications for the ways we define and assess institutional performance and institutional design.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Co-Production, Polycentricity, and Value Heterogeneity: The Ostroms' Public Choice Institutionalism Revisited</p>
+                        <p class="pub-details">(2013), <em>American Political Science Review</em> 107(4): 726-741 (with Paul Dragos Aligica). A version of this is included in <em>Public Governance and the Classical Liberal Tradition</em>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/S0003055413000427" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Revisiting the theory of institutional hybridity and diversity developed by Vincent and Elinor Ostrom to cope with the challenge of the “neither states nor markets” institutional domain, this article reconstructs the Ostromian system along the “value heterogeneity–co-production–polycentricity” axis. It articulates the elements of a theory of value heterogeneity and of the fuzzy boundaries between private and public. It rebuilds the model of co-production, clarifying the ambiguity surrounding a key technical public choice theoretical assumption, and it demonstrates (a) why it should not be confused with the Alchian-Demsetz team production model and (b) how co-production engenders a type of market failure that has been neglected so far. In light of this analysis, the article reconsiders polycentricity, the capstone of the Ostromian system, explaining why polycentricity may be seen as a solution both to this co-production market failure problem and to the problems of social choice in conditions of deep heterogeneity. It also discusses further normative corollaries.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Can Probability Theory Deal with Entrepreneurship?</p>
+                        <p class="pub-details">(2013), <em>Review of Austrian Economics</em> 26(3): 329-345.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11138-012-0193-5" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2162281" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The Austrian theory of entrepreneurship emphasizes the importance of epistemic heterogeneity and the unlistability of the set of all possibilities. A similar concern with what has been called “the art of choosing the space of possibilities” is an important part of Bayesian model selection. Both Austrian and Bayesian authors view the common knowledge assumption as an unrealistic and unnecessary restriction. This coincidence of concerns leads to a joint theory of entrepreneurship. Three important benefits result from this merger: (1) the ability to use Itti &amp; Baldi&#x27;s Bayesian theory of surprise to empirically measure radical surprise and improve the Betrand competition model as a consequence, (2) dealing with the unlistability problem, and (3) better understanding why the emergence of common knowledge is always the outcome of a social process rather than an inherent consequence of “rationality”.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2012</div>
+                    <div class="pub-content">
+                        <p class="pub-title">State Capitalism and the Rent-Seeking Conjecture</p>
+                        <p class="pub-details">(2012), <em>Constitutional Political Economy</em> 23(4): 357-379 (with Paul Dragos Aligica). Also included in <em>State Capitalism</em> edited by Barbara Krug (Edward Elgar 2015), and in <em>Capitalist Alternatives</em>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s10602-012-9128-1" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2149227" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The notion that state capitalism (an economic system “in which the state functions as the leading economic actor and uses markets primarily for political gain”) is a new form of capitalism emerging in the global arena has been recently advanced by several authors. This paper explores the problem of the nature of this system in the light of these claims to novelty. What are its main features as described by these authors? Is state capitalism distinctive from other forms of capitalism or other types of economic systems? Are we really witnessing the emergence of a new type of economic system? To address such questions the paper starts by trying to place the model of state capitalism within the traditional comparative economic systems framework. The inconclusive result leads to a different approach in which the concept of rent-seeking society is used to underlie the structural similarities between mercantilism, real life socialism and state capitalism. The article argues that the conjecture that what has been labeled “state capitalism” is yet another form of rent-seeking system is both robust and worth further investigating.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2012</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentricity: From Polanyi to Ostrom, and Beyond</p>
+                        <p class="pub-details">(2012), <em>Governance</em> 25(2): 237–262 (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1111/j.1468-0491.2011.01550.x" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2149165" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The article overviews and elaborates the concept of polycentricity, defined as a structural feature of social systems of many decision centers having limited and autonomous prerogatives and operating under an overarching set of rules. The article starts by introducing the concept as it was advanced by Michael Polanyi and developed by Elinor and Vincent Ostrom. It continues introducing possible instances of polycentricity as well as related notions, as part of an attempt to further elaborate the concept through a concept design approach that systematically applies the logic of necessary and sufficient conditions. The article concludes by arguing that the polycentricity conceptual framework is not only a robust analytical structure for the study of complex social phenomena, but is also a challenging method of drawing non-ad hoc analogies between different types of self-organizing complex social systems.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2011</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Challenges to technological and economic foresight in the information society</p>
+                        <p class="pub-details">(2011), <em>International Journal of Foresight and Innovation Policy</em> 7(4): 232–250 (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1504/IJFIP.2011.043018" target="_blank" rel="noopener">Journal</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>What happens to our foresight prowess when foundational social changes take place? The paper outlines some basic parameters of the new realities brought about by the information society. Thinking of social forecasting as entailing a combination of economic method with technological foresight, one is able to articulate a more nuanced approach and go beyond the clichés of the day. The paper explores a series of challenges to the practice of technological and economic foresight arguing that, in conjunction, these challenges invite a significant change of attitude in how we approach the practice of social prediction.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="article">
+                    <div class="pub-year">2011</div>
+                    <div class="pub-content">
+                        <p class="pub-title">From 'Broad Studies' to Internet-based 'Expert Knowledge Aggregation': Notes on the methodology and technology of knowledge integration</p>
+                        <p class="pub-details">(2011), <em>Futures</em> 43: 986-995 (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1016/j.futures.2011.06.008" target="_blank" rel="noopener">Journal</a>
+                            <a class="pub-link" href="https://www.academia.edu/5416659/From_Broad_Studies_to_Internet_based_Expert_Knowledge_Aggregation_Notes_on_the_methodology_and_technology_of_knowledge_integration" target="_blank" rel="noopener">Free version</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The article takes as a starting point Herman Kahn&#x27;s concept of a process-based approach to future-oriented knowledge aggregation and integration and discusses the opportunities created by Internet technologies to achieve the goal envisioned by such a model. The article briefly introduces a general framework for analyzing knowledge aggregation, the use of various aggregation mechanisms as well as aggregation systems that rely either on human facilitators (meta-experts) or on computer algorithms. Available online instruments for knowledge aggregation and expert challenge are presented and the possibility of using them for setting up “virtual think tanks” for foresight studies is explored.</p>
+                        </details>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Book Chapters</h3>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The Structure of Government</p>
+                        <p class="pub-details">in <em>The Routledge Handbook of Classical Liberalism</em>, edited by Richard Epstein, Mario Rizzo, and Liya Palagashvili (Routledge, 2026).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.4324/9781003276784-11" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4722370" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This chapter overviews the classical liberal framework for thinking about the proper scope of government functions and their proper allocation to different levels in a federal system. The similarities to and differences from the standard economic approach based on market failures are explored. I cover three key questions: (1) Which goods should be produced by government, funded by government but produced by markets, or left entirely to markets? The distinction between public-private partnerships, vouchers, and cash transfers is also discussed. (2) How should various markets be regulated—by legislatures, by regulatory agencies, by tort law, or by market mechanisms like reputation, certification, and accreditation? (3) Given some answers to the first two questions, at what geographical scale should the government intervention happen?</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2025</div>
+                    <div class="pub-content">
+                        <p class="pub-title">A very controversial affair: Hayek, 'Unlimited' Democracy, and the Pinochet Junta</p>
+                        <p class="pub-details"><em>A Companion to Friedrich Hayek</em>, edited by Rosolino Candella. (Universidad Francisco Marroquín Press, 2025) (with Andrew Farrant).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://bookstore.ufm.edu/libros/a-companion-to-f-a-hayek/" target="_blank" rel="noopener">Publisher</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Elinor Ostrom's Exploration of Self-governance</p>
+                        <p class="pub-details">in <em>Polycentric Governance and the Good Society</em>, edited by Pablo Paniagua and David Thunder (Lexington Books, 2024). Book received the 2025 Open Reason award conferred by Universidad Francisco de Vitoria's Open Reason Institute and the Joseph Ratzinger/Benedict XVI Foundation.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.5040/9798216430452.ch-006" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://www.econlib.org/library/columns/y2024/tarkoselfgovernance.html" target="_blank" rel="noopener">Related article</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2023</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Economic Efficiency and the Quest for a More Just World</p>
+                        <p class="pub-details">in <em>Realism, Ideology, and the Convulsions of Democracy</em> edited by Marta Podemska-Mikluch, Mikayla Novak, and Richard E. Wagner (Springer, 2023).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/978-3-031-39458-4_8" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4204935" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>This paper revisits the debates about the meaning of economic efficiency, and the moral dilemmas associated with using Kaldor-Hicks efficiency or Pareto efficiency for policy analysis. I lay out the best case for efficiency as meta-value, and highlight that it still does not allow us to evade the need to account for conflict and violence. Contrary to many accounts, I argue that Pareto efficiency is a poor normative criterion, while, nonetheless, offering a valuable tool for positive institutional analysis. Pareto efficiency is important not because it tells us what we should do, but because it tells us why injustice persists and reform is often difficult. Kaldor-Hicks efficiency provides a better normative guideline, despite its known problems in terms of inter-personal utility comparisons. Using it as a guide, we can see why (a) we should protect federalism and further build a polycentric order of overlapping governments in which the movement of capital and people is easier; (b) why full-blown anarchy is probably not the ideal; and (c) why we should use auctions more (in particular quadratic voting) and electoral democracy less.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2022</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentricity</p>
+                        <p class="pub-details">in <em>Routledge Handbook of Philosophy, Politics, and Economics</em>, edited by Christopher Melenovsky (Routledge, 2022).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.4324/9780367808983-18" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4294066" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Polycentricity is a system of many inter-dependent but autonomous decision centers operating under an over-arching set of rules and norms that they themselves set up, monitor, and enforce. A decision center is part of the polycentric system (rather than an outsider that may be affected by the system&#x27;s actions) if they are not only subjected to those over-arching rules and norms, but also have some say in their creation, monitoring, enforcement, and change. Polycentricity is an alternative both to hierarchical governance, where lower level decision makers have to obey commands from higher level centers and have little say about the rules imposed upon them from the top-down, and to anarchic (fragmented) governance, where no commonly accepted over-arching rules and norms exist. This paper provides an overview of the literature on polycentricity.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Elinor Ostrom as behavioral economist</p>
+                        <p class="pub-details">in <em>Elinor Ostrom and the Bloomington School: Building a New Approach to Policy and the Social Sciences</em>, edited by Jayme Lemke and Vlad Tarko (Agenda Publishing / McGill-Queen's University Press, 2021).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/9781788211253.004" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3739912" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>Similar to fellow Nobelists Vernon Smith and Richard Thaler, Elinor Ostrom has emphasized not just our cognitive limits, but also the institutions that people create to overcome them. But, while Vernon Smith or Thaler still focus primarily on private choices, and the institutions within which such choices happen, e.g. private financial or health choices, Elinor Ostrom has expanded the realm of inquiry by exploring how bounded rationality also enters the picture in collective action problems. The fact that Elinor Ostrom is primarily interested in collective action, rather than private individual action, has also led her to a different perspective on the limits of rational choice models. For Ostrom, the simplistic rational choice collective action model, as developed in Mancur Olson&#x27;s Logic of Collective Action, leads to wrong predictions about the conditions under which collective action happens (or doesn&#x27;t happen), and, furthermore, biases the analysis in favor of paternalistic solutions for solving collective action problem, as illustrated in Hardin&#x27;s analysis of the tragedy of the commons. The result of Ostrom&#x27;s analysis is a richer concept of rational choice, which simultaneously (a) accepts that individuals will act opportunistically, possibly undermining collective action, and (b) acknowledges the capacities of groups to take advantage of richer behavioral features, like altruistic punishment, fairness, group loyalty, and intrinsic preferences, in order to enable self-governing collective action. This richer concept of human behavior also raises additional concerns about the problems of hierarchical paternalistic proposals, showing that tyranny and oppression can be even more robust than accounted for by the simple rational choice model, particularly when we consider group loyalty.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The comparative assessment of communist and post-communist system performance and human wellbeing: Challenges and insights from in-depth case study approaches</p>
+                        <p class="pub-details"><em>One Hundred Years of Communist Experiments</em> (Central European University Press, 2021) (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1515/9789633864067-006" target="_blank" rel="noopener">Publisher</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2020</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Open-sourcing civil society</p>
+                        <p class="pub-details"><em>Exploring the Social and Political Economy of Alexis de Tocqueville</em>, edited by Peter Boettke and Adam Martin (Palgrave Macmillan, 2020).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/978-3-030-34937-0_10" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3387154" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>What role does civil society play in managing the effects of creative destruction? What are the prospects of open-source social networks? Can new technologies like the blockchain enable the rebirth of mutual aid societies? I argue that we can draw broad lessons about how to build communities in the internet era from the successful operation of open-source projects. Open source is successful because of a technological infrastructure that enables people to interact in particularly productive ways. I discuss the limits of open source and ask whether the same kind of infrastructure can be adapted for social purposes, and for expanding the operation of non-profits.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Institutional complexity and the public choice analysis of feasible policy changes</p>
+                        <p class="pub-details">in <em>Ostrom's Tensions: Reexamining the Political Economy and Public Policy of Elinor C. Ostrom</em>, edited by Roberta Q. Herzberg, Paul Dragos Aligica, and Peter J. Boettke. (Arlington VA: Mercatus Center at George Mason University, 2019).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.mercatus.org/hayekprogram/research/books/ostroms-tensions" target="_blank" rel="noopener">Book chapter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Faustian bargains: Power-sharing, constitutions, and the practice of polycentricity</p>
+                        <p class="pub-details">in <em>Governing Complexity: Analyzing and Applying Polycentricity</em>, eds. William A. Blomquist, Dustin Garrick and Andreas Thiel (Cambridge University Press, 2019) (with Edella Schlager and Mark Lutter).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1017/9781108325721.011" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3288307" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>We explore how different processes of constitution formation involve tradeoffs between exclusion, stability, and commitment, as institutional arrangements are devised for managing cooperation, competition, and conflicts among independent decision-making centers. We build upon John Searle&#x27;s institutional theory and explain how it helps us better understand Vincent Ostrom&#x27;s idea of a &#x27;Faustian bargain&#x27;, in which individuals and small-scale organizations give up some of their autonomy to higher level governments in the hope of capturing various economies of scale benefits, while trying to avoid enabling top-down abuses of power. Searle&#x27;s theory also allows us to better model the formal and informal processes of institutional change. We explore these challenges of constitution formation and power sharing among centers of decision making using two examples: New York City watersheds, in which power-sharing occurs at different levels, between the city government, counties, towns and villages, the state of NY; and the post-civil war situation in Somalia, in which leaders of different ethnic groups built agreements and eventually introduced democracy.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2017</div>
+                    <div class="pub-content">
+                        <p class="pub-title">The evolution of governance structures in a polycentric system</p>
+                        <p class="pub-details">in <em>Handbook of Behavioral Economics and Smart Decision-Making: Rational Decision-Making within the Bounds of Reason</em>, ed. Morris Altman (Edward Elgar Publishing, 2017) (with Edward McPhail).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.4337/9781782549598.00025" target="_blank" rel="noopener">Publisher</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>The Tiebout competition model is often criticized for its unrealistic assumptions. We develop an imperfect Tiebout competition model in which households have no information about other jurisdictions (moving decisions are blind), and local jurisdictions operate as revenue-maximizing Leviathans. We show that, even under such harsh assumptions, jurisdictions will not increase taxes without also increasing the quality of their public services. The model also opens the door for understanding various possible vicious spirals, e.g. as a result of factor prices shocks, co-production problems, and income-based sorting. We also show that, in general, the model does not lead to the calculus of consent optimum, which opens the possibility for conceptualizing which constitutional rules would tend to constrain the system to evolve towards optimum levels of centralization or decentralization across all public issues. Last but not least, because the model involves positive moving costs, we explain the origins of voice, as an alternative to exit. When people do not engage in exit, either because they still hold up hope that public services will improve or because they do not have the resources to move, they increase their involvement in other activities such as voice and co-production.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2014</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Firm internationalization in transition economic systems: Insights from a Romanian case study</p>
+                        <p class="pub-details">in <em>Internationalization of Firms from Economies in Transition: The Effects of a Politico-Economic Paradigm Shift</em> edited by Mai Thi Thanh Thai and Ekaterina Turkina (Edward Elgar Publishing, 2014) (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.4337/9781783474707.00014" target="_blank" rel="noopener">Publisher</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Romania: Impressive short-term improvisation, continuing long-term structural problems</p>
+                        <p class="pub-details">in <em>From Reform to Growth: Managing the Economic Crisis in Europe</em> edited by Vít Novotný (Brussels, Belgium: The Center for European Studies, 2013) (with Paul Dragos Aligica).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.martenscentre.eu/publication/from-reform-to-growth-managing-the-economic-crisis-in-europe/" target="_blank" rel="noopener">Book chapter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="chapter">
+                    <div class="pub-year">2012</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Elinor Ostrom's life and work</p>
+                        <p class="pub-details">in Elinor Ostrom's <em>Future of the Commons: Beyond Market Failure and Government Regulation</em> (London, UK: Institute of Economic Affairs, 2012).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://iea.org.uk/publications/research/the-future-of-the-commons-beyond-market-failure-and-government-regulation" target="_blank" rel="noopener">Publisher</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2267381" target="_blank" rel="noopener">SSRN</a>
+                            <a class="pub-link" href="https://iea.org.uk/sites/default/files/publications/files/IEA%20Future%20of%20the%20Commons%20web%2029-1.10.12.pdf" target="_blank" rel="noopener">Free PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Peer-Reviewed Reports</h3>
+
+                <div class="pub-item" data-type="report">
+                    <div class="pub-year">2017</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Polycentric Financial Governance: A Theory of Financial Resilience</p>
+                        <p class="pub-details">Mercatus Center, Financial Markets Working Group (with Alex Salter). This is an early version of the "Governing the Banking System" paper published in <em>Journal of Institutional Economics</em>. Available at: <a href="https://www.mercatus.org/publications/governing-financial-system-fiscal-resilience" target="_blank" rel="noopener">https://www.mercatus.org/publications/governing-financial-system-fiscal-resilience</a>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.mercatus.org/publications/governing-financial-system-fiscal-resilience" target="_blank" rel="noopener">Report</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3084352" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                        <details class="pub-abstract">
+                            <summary>Abstract</summary>
+                            <p>We develop a theory of financial stability based on insights from the literature on polycentric governance and institutional resilience. We contend that top-down regulatory approaches to achieving financial stability will prove ineffective, due to various knowledge and incentive problems. In contrast, a polycentric banking system contains an evolved and mutually compatible set of overlapping rules that align incentives and generate knowledge, promoting financial stability. In short, bottom-up approaches to financial stability are institutionally resilient; top-down approaches are not. We conclude our analysis by framing our contribution in light of Nobel laureate E. Ostrom&#x27;s &#x27;design principles&#x27; for robust governance institutions.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="report">
+                    <div class="pub-year">2015</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Crony capitalism</p>
+                        <p class="pub-details">Ifo Institute, Center for Economic Studies (CES), <em>CESIfo DICE Report: Journal for Institutional Comparisons</em> 13(3): 27-32 (with Paul Dragos Aligica). Available at: <a href="https://www.cesifo-group.de/ifoHome/publications/docbase/DocBase_Content/ZS/ZS-CESifo_DICE_Report/zs-dice-2015/zs-dice-2015-3/11112015003005.html" target="_blank" rel="noopener">https://www.cesifo-group.de/ifoHome/publications/docbase/DocBase_Content/ZS/ZS-CESifo_DICE_Report/zs-dice-2015/zs-dice-2015-3/11112015003005.html</a>.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://ideas.repec.org/a/ces/ifodic/v13y2015i03p27-32.html" target="_blank" rel="noopener">Report record</a>
+                            <a class="pub-link" href="https://www.ifo.de/DocDL/dice-report-2015-3_Tarko-Aligica_October.pdf" target="_blank" rel="noopener">Free PDF</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Book Reviews</h3>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2023</div>
+                    <div class="pub-content">
+                        <p class="pub-title"><em>Toward a Political Economy of the Commons: Simple Rules for Sustainability</em> by Meina Cai, Ilia Murtazashvili, Jennifer Brick Murtazashvili, Raufon Salahodjaev</p>
+                        <p class="pub-details"><em>The Independent Review</em> 28(2).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.independent.org/tir/2023-fall/towards-a-political-economy-of-the-commons/" target="_blank" rel="noopener">Free review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title"><em>F.A. Hayek and the Epistemology of Politics: The Curious Task of Economics</em> by Scott Scheall</p>
+                        <p class="pub-details"><em>Public Choice</em>, Issue 3-4.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11127-021-00909-7" target="_blank" rel="noopener">Review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2021</div>
+                    <div class="pub-content">
+                        <p class="pub-title"><em>Local Accountability and National Coordination in Fiscal Federalism</em> by Charles R. Hankla, Jorge Martinez-Vazquez, and Raul Alberto Ponce-Rodriguez</p>
+                        <p class="pub-details"><em>Publius: The Journal of Federalism</em> 51(2): e16.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1093/publius/pjaa041" target="_blank" rel="noopener">Review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2017</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Aviezer Tucker and Gian Piero de Bellis (eds), <em>Panarchy: Political Theories of Non-Territorial States</em></p>
+                        <p class="pub-details"><em>The Independent Review</em> 22(2).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.independent.org/tir/2017-fall/panarchy/" target="_blank" rel="noopener">Free review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2016</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Randall G. Holcombe's <em>Advanced Introduction to the Austrian School of Economics</em></p>
+                        <p class="pub-details"><em>The Independent Review</em> 20(4).</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.independent.org/tir/2016-spring/advanced-introduction-to-the-austrian-school-of-economics/" target="_blank" rel="noopener">Free review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Lawrence H. White's <em>The Clash of Economic Ideas: The Great Policy Debates and Experiments of the Past Hundred Years</em></p>
+                        <p class="pub-details"><em>Economic Affairs</em>, Autumn.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://iea.org.uk/blog/reviewed-the-clash-of-economic-ideas" target="_blank" rel="noopener">Free review</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="review">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Mark Pennington's <em>Robust Political Economy: Classical Liberalism and the Future of Public Policy</em></p>
+                        <p class="pub-details"><em>Review of Austrian Economics</em> 26(2): 243-245.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://doi.org/10.1007/s11138-013-0204-1" target="_blank" rel="noopener">Review</a>
+                            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2209552" target="_blank" rel="noopener">SSRN</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <h3 class="pub-category">Writings for Popular Audiences</h3>
+
+                <div class="pub-item" data-type="popular">
+                    <div class="pub-year">2025</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Is Capitalism Making Us Lonely?</p>
+                        <p class="pub-details"><em>EconLib</em>, September 1, 2025.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.econlib.org/library/columns/y2025/tarkolonely.html" target="_blank" rel="noopener">EconLib</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="popular">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Self-Governance As Co-Production of Rules</p>
+                        <p class="pub-details"><em>EconLib</em>, June 3, 2024.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.econlib.org/library/columns/y2024/tarkoselfgovernance.html" target="_blank" rel="noopener">EconLib</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item" data-type="popular">
+                    <div class="pub-year">2020</div>
+                    <div class="pub-content">
+                        <p class="pub-title">Early Admission</p>
+                        <p class="pub-details"><em>Discourse Magazine</em>, July 6, 2020. The best way to boost falling college enrollment is to let excellent high school students in early.</p>
+                        <div class="pub-links">
+                            <a class="pub-link" href="https://www.discoursemagazine.com/p/early-admission" target="_blank" rel="noopener">Discourse Magazine</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- END GENERATED: publications -->
+        </div>
+    </section>
+
+    <!-- Teaching Section -->
+    <section id="teaching" class="section">
+        <div class="container">
+            <h2 class="section-title">Teaching</h2>
+            <p class="section-subtitle">Courses marked with * are regularly taught over multiple years.</p>
+            
+            <!-- BEGIN GENERATED: teaching -->
+            <div class="teaching-grid">
+                <div class="teaching-block">
+                    <h3>University of Arizona</h3>
+                    <ul class="course-list">
+                        <li><span class="course-code">PPEL-150</span> Capitalism and Socialism *</li>
+                        <li><span class="course-code">PPEL-301</span> Foundations of Economics *</li>
+                        <li><span class="course-code">PPEL-320</span> Classics in the History of Political Economy</li>
+                        <li><span class="course-code">PHIL-400</span> Special Topics in Philosophy: Introduction to Global Priorities *</li>
+                        <li><span class="course-code">PPEL-430 / 530</span> Data Science for Social Science *</li>
+                        <li><span class="course-code">PPEL-410 / 510</span> The Economic Analysis of Law *</li>
+                        <li><span class="course-code">PPEL-496</span> Advanced Topics in Political Economy</li>
+                        <li><span class="course-code">PPEL-555</span> Choice, Evolution, and Institutions *</li>
+                        <li><span class="course-code">PHIL-596F</span> Model Thinking in Political Philosophy</li>
+                    </ul>
+                </div>
+                <div class="teaching-block">
+                    <h3>Dickinson College</h3>
+                    <ul class="course-list">
+                        <li><span class="course-code">FYSM-100</span> The Economic History of the World</li>
+                        <li><span class="course-code">ECON-111</span> Introduction to Microeconomics *</li>
+                        <li><span class="course-code">ECON-214</span> Special Topics: Introduction to Austrian Economics</li>
+                        <li><span class="course-code">ECON-214</span> Special Topics: Entrepreneurship and Economic Disruption</li>
+                        <li><span class="course-code">ECON-278</span> Intermediate Microeconomic Theory *</li>
+                        <li><span class="course-code">ECON-314</span> Special Topics: Introduction to Public Choice</li>
+                        <li><span class="course-code">ECON-496</span> Austrian Political Economy</li>
+                        <li><span class="course-code">ECON-496</span> Applied Statistical Methods and Comparative Institutions *</li>
+                    </ul>
+                </div>
+                <div class="teaching-block">
+                    <h3>George Mason University</h3>
+                    <ul class="course-list">
+                        <li><span class="course-code">ECON-403</span> Austrian Economics</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- END GENERATED: teaching -->
+        </div>
+    </section>
+
+    <!-- Talks Section -->
+    <section id="talks" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Selected Talks &amp; Presentations</h2>
+            
+            <!-- BEGIN GENERATED: talks -->
+            <div class="talks-content">
+                <h3>Keynotes & Invited Talks (36)</h3>
+                <div class="talk-item">
+                    <div class="talk-date">2026</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Responsible Economics</p>
+                        <p class="talk-venue">workshop organized by the Independent Institute and the American Institute of Economic Research, Houston, TX (November 19-20, 2026).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2025</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Institutional Change in Open Societies</p>
+                        <p class="talk-venue">workshop organized by Liberty Fund, Louisville, Kentucky (March 5-6, 2025).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2026</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Patterns of Contestation</p>
+                        <p class="talk-venue">. Keynote address at the "Decentralization, Self-Governance and Polycentric Public Administration", National University of Political Studies and Administration, Bucharest, Romania (June 9th - 10th, 2026).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2025</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentric AI Governance</p>
+                        <p class="talk-venue">AI Governance Initiative of the University of Oxford (August 12, 2025, virtual workshop)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2025</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Future of Meaningful Work</p>
+                        <p class="talk-venue"><em>Humanomics: The Opportunities and Challenges of Modeling Humans with Moral Sentiments</em> at the Heider College of Business at Creighton University (June 17-18, 2025, Omaha)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2025</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Future of Meaningful Work</p>
+                        <p class="talk-venue"><em>PPE Summer School</em> at University of San Diego (June 3-6, 2025, San Diego).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2024</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Politics of Public Finance</p>
+                        <p class="talk-venue"><em>PPE Summer School</em> at University of San Diego (June 3-6, 2024, San Diego).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Keynote speaker at the "Ex Pluribus Unum: Articulating Res Publica in a Complex Society" conference at University of Navarra (Pamplona, Spain, October 20, 2023).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Role Models</p>
+                        <p class="talk-venue">The Broadwell College of Business and Economics at Fayetteville State University (Oct 10, 2023, Fayetteville, NC).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Capitalism and its Crisis of Legitimacy</p>
+                        <p class="talk-venue"><em>PPE Summer School</em> at University of San Diego (June 5-9, 2023, San Diego).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The origins of democracy</p>
+                        <p class="talk-venue">lecture as part of the "Warrior-Scholar Project" organized by <em>Veterans Education and Transition Services</em> at University of Arizona (Tucson, AZ, July 19, 2023).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Economic resilience: Conceptualisation and interpretation</p>
+                        <p class="talk-venue">at the <em>Resilience, Governance, and Institutional Performance: National and International Perspectives</em> conference at the West University of Timisoara (Timisoara, Romania, April 11-13, 2023).</p>
+                    </div>
+                </div>
+                <details class="talk-group">
+                    <summary>Show all keynotes & invited talks (36)</summary>
+                    <div class="talk-group-items">
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Constructing personal identities in markets, society, and politics</p>
+                        <p class="talk-venue">at the <em>Humanomics Workshop</em> at Troy University (Feb 23, 2023, Troy, AL).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2022</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Principal scholar in the foundations sequence of the <em>Mercatus Center</em>'s 2022-23 Adam Smith Fellowship. "Liberty, Self-Governance &amp; Polycentrism: Key Contributions of Institutional Economics" (April 28-May 1, 2022, Tucson; February 2-5, 2023, Tucson).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2022</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Workshop on Alternative Governance</p>
+                        <p class="talk-venue">organized by <em>Universidad Francisco Marroquín</em> and the <em>American Institute for Economic Research</em> (November 7-9, 2022, Guatemala City, Guatemala).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2022</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Keynote Speaker at the <em>Humanomics</em> Symposium at the Heider College of Business at Creighton University (March 18-19th, 2022, Omaha)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Allure of the Liberal Dictator</p>
+                        <p class="talk-venue"><em>Institute for Humane Studies</em>, "Speak for a Sandwich" seminar, (December 7th, 2021, virtual seminar).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentricity</p>
+                        <p class="talk-venue"><em>Universidad San Francisco de Quito</em>, Economics Department brown bag seminar (October 13, 2021, virtual seminar).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Varieties of Regulatory Regimes</p>
+                        <p class="talk-venue">presented at <em>New York University</em>, Department of Economics, Colloquium on Economic Institutions and Market Processes (September 13th, 2021, virtual seminar); <em>Center for the Study of Economic Liberty</em> at <em>Arizona State University</em>, PPE Research Seminar (September 24, 2021, virtual seminar); <em>Entangled Political Economy Research Network</em> (Oct 19, 2021, virtual seminar). Published version is titled "International Regulatory Diversity Over 50 Years" (in <em>Public Choice</em>).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Capitalism in Crisis? Rethinking the Legitimacy of the Market Economy</p>
+                        <p class="talk-venue"><em>Institute for the Study of Economic Growth</em> at Wichita State University (March 5th, 2021, Wichita, Kansas, virtual seminar).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Roundtable Celebrating the Bloomington School, <em>The Ostrom Workshop</em> at Indiana University (February 3rd, 2021, Bloomington, Indiana, virtual seminar).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2020</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Simple Rules for a More Inclusive Economy</p>
+                        <p class="talk-venue">at the conference "The Strengths and Weaknesses of Simple Rules" organized by the <em>Classical Liberal Institute</em> at New York University School of Law (February 27–29, 2020, New York).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2019</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Capitalism in Crisis: Rethinking the Legitimacy of the Market Economy</p>
+                        <p class="talk-venue">University of Arizona's <em>PPEL Club</em> (October 23, 2019, Tucson, Arizona).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2019</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Self-governance, robust political economy, and the reform of public administration</p>
+                        <p class="talk-venue"><em>Social Philosophy &amp; Policy</em>, "The Administrative State" conference at University of Arizona (December 5-7, 2019, Tucson, Arizona).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2019</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Arbitrage, Minority Games, and the Discovery of Economic Equilibrium</p>
+                        <p class="talk-venue">. North Dakota State University, Economics Department and the <em>Center for the Study of Public Choice and Private Enterprise</em> (February 4th, 2019, Fargo, North Dakota). Middle Tennessee State University, Economics Department and the <em>Political Economy Research Institute</em> (February 8th, 2019, Murfreesboro, Tennessee).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2019</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Understanding the Post-Communist Transition in Eastern Europe</p>
+                        <p class="talk-venue">Troy University, Sorrell College of Business and the <em>Manuel H. Johnson Center for Political Economy</em> (February 13th, 2019, Troy, Alabama).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2018</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Is Institutional Design Possible? How Elinor Ostrom's IAD Framework Copes with the Combinatorial Explosion in Institutional Complexity</p>
+                        <p class="talk-venue"><em>Tensions in Elinor Ostrom's Political Economy Project</em>, symposium hosted by Mercatus Center (July 31 – August 1st, 2018, Fairfax, Virginia).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2018</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Self-governance and the reform of public administration</p>
+                        <p class="talk-venue">(talk), <em>Reforming Our Institutions</em>, seminar hosted by the <em>Institute of Humane Studies</em> and the <em>State Policy Network</em> (July 20–21, 2018, Chicago, Illinois).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2018</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Ordoliberalism Revisited: A Tocquevillian Perspective on the Challenge of Institutional Design</p>
+                        <p class="talk-venue"><em>Applied Research in Political Economy</em>, colloquium hosted by <em>Mercatus Center</em> (June 5–6, 2018, Fairfax, Virginia).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2018</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Mercatus Center book panel on <em>Elinor Ostrom: An Intellectual Biography</em> (January 25, 2018, Fairfax, Virginia)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2017</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Neoliberalism and Regulatory Capitalism: Understanding the 'Freer Markets More Rules' Puzzle</p>
+                        <p class="talk-venue">at the <em>Comparative Capitalism</em> Conference at the University of Utah (Sept 28-29, 2017, Salt Lake City, Utah).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentricity: The potential and limits of the analogy between competitive governance and market competition</p>
+                        <p class="talk-venue">at the <em>Polycentricity Workshop</em> at Indiana University (December 14-17, 2015, Bloomington, Indiana).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2012</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Co-Production, Polycentricity, and Public Value</p>
+                        <p class="talk-venue"><em>Creating Public Value in a Multi-Sector, Shared-Power World</em> conference at the University of Minnesota, September 20-22, 2012.</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2012</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Romania: Impressive improvisation on the short run, dark structural clouds on the long run horizon</p>
+                        <p class="talk-venue"><em>The Uses of Austerity: Spending Cuts, Stimulus and Reform in the Economic Crisis</em> authors meeting conference organized by the <em>Centre for European Studies</em> (June 21-22, 2012, Brussels, Belgium).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2010</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Economic Performance, Social Safety, and Individual Happiness: A Comparative Approach to Communist and Post-Communist Romania</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at the International Symposium "The First Years of Post-Communism: Transitions and Legacies" organized by the <em>Institute for the Investigation of Communist Crimes and the Memory of the Romanian Exile</em> (IICCMER) (November 26, 2010, Bucharest, Romania).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2011</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Costs of Drug Prohibition</p>
+                        <p class="talk-venue">at the conference <em>A War without Winners: 50 Years of Drug Prohibition</em> organized by the <em>Romanian Harm Reduction Network</em> (June 24, 2011, Bucharest, Romania).</p>
+                    </div>
+                </div>
+                    </div>
+                </details>
+                <h3>Conference Presentations (39)</h3>
+                <details class="talk-group">
+                    <summary>Show all conference presentations (39)</summary>
+                    <div class="talk-group-items">
+                <div class="talk-item">
+                    <div class="talk-date">2026</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Explaining Communist Nostalgia: A Romanian Case Study</p>
+                        <p class="talk-venue"><em>Southern Economic Association</em>, Houston, TX (November 21-23, 2026)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2024</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Politics of Public Finance: A Synthesis of the Buchanan-Wagner Perspective on Public Debt</p>
+                        <p class="talk-venue"><em>Markets &amp; Society</em> conference, (October 11-4, 2024, Falls Church, VA) and at <em>World Interdisciplinary Network for Institutional Research</em> annual conference (September 18-21, 2024, Pittburgh, PA).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2024</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Conflict and Cooperation Perspectives on Capitalism</p>
+                        <p class="talk-venue"><em>World Interdisciplinary Network for Institutional Research</em> annual conference (September 18-21, 2024, Pittburgh, PA).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Capitalism and the Search for a Meaningful Life</p>
+                        <p class="talk-venue"><em>Markets &amp; Society</em> conference (October 21-3, 2023, Falls Church, VA)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Kirzner at 50: Putting Competition back in 'Competition and Entrepreneurship'</p>
+                        <p class="talk-venue">panel at the <em>Academy of Management</em> 83rd Annual Meeting (August 4-8, 2023).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2023</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Social Norms, Personal Identity, and Rational Choice</p>
+                        <p class="talk-venue">at the 60th Annual Meetings of the <em>Public Choice Society</em> (March 2-4, 2023, Seattle).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2022</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Patterns of Contestation: An empirical exploration of the tension between diversity and stability</p>
+                        <p class="talk-venue"><em>Markets &amp; Society</em> conference, (October 21-2, 2022, Falls Church, VA); <em>Ostrom Workshop WOW6 Conference</em> (June 18-21, 2019, Indiana University Bloomington).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2022</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentric Status Contests</p>
+                        <p class="talk-venue">presented at <em>PPE Society</em> conference (February 3-5, 2022, New Orleans); <em>World Interdisciplinary Network for Institutional Research</em>, Workshop on Firms, Markets and Polycentricity (8-9 December 2021, online); <em>Southern Economic Association</em>, 91st Annual Meeting (November 20-22, 2021, Houston, Texas).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2021</div>
+                    <div class="talk-content">
+                        <p class="talk-title">A social contract perspective on public administration</p>
+                        <p class="talk-venue"><em>Society for Institutional &amp; Organizational Economics</em> (June 1st, 2021, online)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2020</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Political Economy of Slippery Slopes: Hayek's Road to Serfdom, Samuelson's theory of capitalist fascism, and the origins of The Reason of Rules</p>
+                        <p class="talk-venue">(with Andrew Farrant), <em>Winter Institute for the History of Economic Thought</em> at Arizona State University (January 23-25, 2020, Tempe, Arizona).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2018</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Self-governing solutions to behavioral economics problems</p>
+                        <p class="talk-venue">(with Tucker Quinn), at the <em>Southern Economic Association</em>, 88th Annual Meeting (November 18-20, 2018, Washington DC).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2017</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Entrepreneurship, Minority Games, and the Discovery of Economic Equilibrium</p>
+                        <p class="talk-venue">(with Mengting Chao) at the <em>Southern Economic Association</em>, 87th Annual Meeting (November 17-19, 2017, Tampa, Florida).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2017</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Devil's Fix: James M. Buchanan and the Pinochet Junta</p>
+                        <p class="talk-venue">(with Andrew Farrant) at the 54th Annual Meetings of the <em>Public Choice Society</em> (March 2-4, 2017, New Orleans, Louisiana).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2017</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Contestation, Shared Community, and Development</p>
+                        <p class="talk-venue">at the 54th Annual Meetings of the <em>Public Choice Society</em> (March 2-4, 2017, New Orleans, Louisiana).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2016</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Left Behind: Towards an Explanation of Communist Nostalgia</p>
+                        <p class="talk-venue">(with Olga Nicoara), <em>Southern Economic Association</em>, 86th Annual Meeting (November 19-21, 2016, Washington, DC).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2016</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Renegotiating Faustian Bargains: How Political Power Operates in a Rule of Law System</p>
+                        <p class="talk-venue"><em>Southern Economic Association</em>, 86th Annual Meeting (November 19-21, 2016, Washington, DC).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2016</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentricity: What it is and why it matters?</p>
+                        <p class="talk-venue">(with Ion Sterpan) at the 53rd Annual Meetings of the <em>Public Choice Society</em> (March 10-12, 2016, Ft. Lauderdale, Florida).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2016</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Evolution of Governance Structures in a Polycentric System</p>
+                        <p class="talk-venue">(with Edward McPhail) at the 53rd Annual Meetings of the <em>Public Choice Society</em> in the "Governance and public choice: Ostromian themes and interpretations" panel organized by Paul Dragos Aligica (March 10-12, 2016, Ft. Lauderdale, Florida).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Economic Development in a Rent-seeking Society: The Vietnam Development Model</p>
+                        <p class="talk-venue">(with Christine Ngo) at the <em>Southern Economic Association</em> annual meeting (November 21-23, 2015, New Orleans, Louisiana)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentric Structure and Informal Norms: Competition and Coordination within the Scientific Community</p>
+                        <p class="talk-venue">at the <em>Southern Economic Association</em> annual meeting (November 21-23, 2015, New Orleans, Louisiana)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentric Stakeholder Analysis: Corporate Governance and Corporate Social Responsibility under Value Heterogeneity</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at the <em>Academy of Management</em> 75th annual meeting (August 7-11, 2015, Vancouver, British Columbia, Canada)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Escape from Europe: A Calculus of Consent Model of the Origins of Democracy in North America</p>
+                        <p class="talk-venue">(with Kyle O'Donnell) at the <em>Association of Private Enterprise Education</em> International Conference in the "Contributions to Virginia Political Economy" panel organized by Peter Boettke (April 12-14, 2015, Cancún, Mexico).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Economic Theory of a Compound Republic: A Calculus of Consent Model of Self-Governance, Institutional Diversity, and Optimal Federalism</p>
+                        <p class="talk-venue">at the 52nd Annual Meetings of the <em>Public Choice Society</em> in "Public Choice and the Fiscal Constitution" panel organized by Georg Vanberg (March 12-15, 2015, San Antonio, Texas).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2015</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Escape from Europe: A Calculus of Consent Model of the Origins of Democracy in North America</p>
+                        <p class="talk-venue">(with Kyle O'Donnell) at the at the 52nd Annual Meetings of the <em>Public Choice Society</em> (March 12-15, 2015, San Antonio, Texas), finalist at the Ostrom Prize.</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2014</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Entrepreneurial Capitalism: The Microeconomics, Institutions, and Ideology of Sustainable Disequilibrium</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at <em>Southern Economic Association</em> annual meeting, on the "The Political Economy of Entrepreneurial Capitalism" panel organized by the <em>Society for the Development of Austrian Economics</em> (November 22-24, 2014, Atlanta, Georgia).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2014</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentricity and the Meaning of Self-Governance: The Role of the Calculus of Consent in Elinor Ostrom's 'Design Principles'</p>
+                        <p class="talk-venue">at the <em>Workshop on the Ostrom Workshop</em> (WOW5) (June 18-21, 2014, Indiana University Bloomington).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2014</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Out-of-Control Capitalism? The Political Consequences of Creative Destruction</p>
+                        <p class="talk-venue">at the <em>Association of Private Enterprise Education</em> Annual Conference (April 13-15, 2014, Las Vegas, Nevada).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2014</div>
+                    <div class="talk-content">
+                        <p class="talk-title">A Structural Analysis of Regulatory Capitalism</p>
+                        <p class="talk-venue">(with Julia Norgaard and Ryan Safner) at the <em>Association of Private Enterprise Education</em> Annual Conference (April 13-15, 2014, Las Vegas, Nevada).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2014</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Polycentricity and the Meaning of Self-Governance: The Role of the Calculus of Consent in Elinor Ostrom's 'Design Principles'</p>
+                        <p class="talk-venue">at the <em>The 51st Annual Public Choice Society Conference</em> (March 6-9, 2014, Charleston, South Carolina).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Co-Production, Polycentricity and Value Heterogeneity: The Ostroms' Public Choice Institutionalism Revisited</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica), <em>Southern Economic Association</em> annual meeting (November 23-25, 2013, Tampa, Florida)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Resilience and Market Failure</p>
+                        <p class="talk-venue"><em>Society for the Development of Austrian Economics</em> at the <em>Southern Economic Association</em> annual meeting (November 23-25, 2013, Tampa, Florida)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Emergence of Action Arenas: Searle and Ostrom on the Interplay between Political Power and Institutional Evolution</p>
+                        <p class="talk-venue"><em>Institute for Humane Studies</em> Fall Research Colloquium (November 15-17, 2013, Fairfax, Virginia).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Firm Internationalization in Transition Economies: A Romanian Case Study through Public Choice Theoretical Lenses</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica), <em>Academy of Management</em> 73rd annual meeting, conference theme "Capitalism in Question", on the panel "Firm Internationalization in Transition Economies" (August 9-13, 2013, Orlando, Florida)</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">The Varieties of Liberty Ideals: Do Conservatives, Progressives and Libertarians Understand Freedom Differently?</p>
+                        <p class="talk-venue">at the Symposium on Scholarship &amp; a Free Society organized by the <em>Institute for Humane Studies</em> (May 24 – 27, 2013, George Mason University, Fairfax, VA).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Crony Capitalism: Rent-Seeking, Institutions, and Ideology</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at the <em>Association of Private Enterprise Education</em> Annual Conference on the panel "Regulatory force: its nature and impact" (April 14 - 16, 2013, Maui, Hawaii).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2013</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Alternative Economic Systems and Institutional Resilience: Lessons from Elinor Ostrom's Work</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at the <em>Association of Private Enterprise Education</em> Annual Conference on the panel "Lin Lives" (April 14 - 16, 2013, Maui, Hawaii).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2012</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Economic Systems, Stages Theory and the Political Economy of Regulatory Capitalism</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica) at the 82nd annual conference of the <em>Southern Economic Association</em> (November 16-18, 2012, New Orleans, LA).</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2012</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Regulatory Capitalism: Overview of the concept, implications of the phenomenon</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica), at the <em>Association of Private Enterprise Education</em> Annual Conference (April 1-3, 2012, Las Vegas, Nevada). Conference theme: "Wither Leviathan? Changing Roles for the State". For the panel organized by Richard Williams, "From Regulatory Capitalism to Regulatory Global Regimes".</p>
+                    </div>
+                </div>
+                <div class="talk-item">
+                    <div class="talk-date">2012</div>
+                    <div class="talk-content">
+                        <p class="talk-title">Exploring State Capitalism: Theories and Models of Mercantilism, Socialism, and Rent Seeking</p>
+                        <p class="talk-venue">(with Paul Dragos Aligica), at the <em>Association of Private Enterprise Education</em> Annual Conference (April 1-3, 2012, Las Vegas, Nevada). Conference theme: "Wither Leviathan? Changing Roles for the State".</p>
+                    </div>
+                </div>
+                    </div>
+                </details>
+            </div>
+            <!-- END GENERATED: talks -->
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Awards &amp; Fellowships</h2>
+            
+            <!-- BEGIN GENERATED: awards -->
+            <div class="awards-timeline">
+                <div class="award-item">
+                    <div class="award-year">2022</div>
+                    <div class="award-content">
+                        <p><em>Institute for Humane Studies</em> "Free Speech and Open Inquiry" Grant, Spring 2022, financial support for University of Arizona's PPEL/PHIL 469/569 class "Freedom of Expression in Philosophy and Law".</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2020, 2019</div>
+                    <div class="award-content">
+                        <p>Finalist for 2020 Elinor Ostrom Prize of the <em>World Interdisciplinary Network for Institutional Research</em> for the best paper published in the <em>Journal of Institutional Economics</em> in 2019, for the paper co-authored with Alex Salter, "Governing the Banking System: An Assessment of Resilience Based on Elinor Ostrom's Design Principles", <em>JOIE</em> 15(3): 505-519.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2019, 2020</div>
+                    <div class="award-content">
+                        <p><em>Hayek Fund for Scholars Award</em> from the <em>Institute for Humane Studies</em>, August 2019 , Fall 2020 .</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2020</div>
+                    <div class="award-content">
+                        <p><em>Charles Koch Foundation</em>, 2020, funding for two workshops on the theme "Capitalism in Crisis? Rethinking the Legitimacy of the Market Economy".</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2018</div>
+                    <div class="award-content">
+                        <p>Winner of the Best Book Award for <em>Elinor Ostrom: An Intellectual Biography</em> from the <em>Society for the Development of Austrian Economics</em> at the <em>Southern Economic Association</em> conference, 2018.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2015</div>
+                    <div class="award-content">
+                        <p>Winner of the Academy of Management, Social Issues in Management Division's <em>Halloran Best Paper on History of CSR Award</em> for "Polycentric Stakeholder Analysis: Corporate Governance and Corporate Social Responsibility under Value Heterogeneity" (with Paul Dragos Aligica), 2015.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2015</div>
+                    <div class="award-content">
+                        <p><em>Israel M. Kirzner Award for Outstanding Dissertation in Austrian Economics</em>, Economics Department at George Mason University, 2015.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2015</div>
+                    <div class="award-content">
+                        <p>Finalist for the <em>Vincent and Elinor Ostrom Prize</em> of the <em>Public Choice Society</em> for the paper "Escape from Europe: A Calculus of Consent Model of the Origins of Liberal Institutions in British American Colonies" (with Kyle O'Donnell), 2015. Published in <em>Constitutional Political Economy</em>.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2015</div>
+                    <div class="award-content">
+                        <p><em>Student Fellow</em> of the <em>Public Choice Society</em>, 2015.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2011–2013</div>
+                    <div class="award-content">
+                        <p><em>PhD Fellow</em> at <em>Mercatus Center</em> at George Mason University, August 2011 – May 2013.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2012, 2013</div>
+                    <div class="award-content">
+                        <p><em>Graduate Student Summer Research Fellowship</em> from <em>Mercatus Center</em>, 2012, 2013, 2014.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2012</div>
+                    <div class="award-content">
+                        <p><em>Hayek Fund for Scholars Fellowship</em> from the <em>Institute for Humane Studies</em>, September 2012.</p>
+                    </div>
+                </div>
+                <div class="award-item">
+                    <div class="award-year">2012, 2015</div>
+                    <div class="award-content">
+                        <p><em>Young Scholars Program</em> from the <em>Association for Private Enterprise Education</em>, 2012, 2015.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- END GENERATED: awards -->
+        </div>
+    </section>
+
+    <!-- Collaborators Section -->
+    <section id="collaborators" class="section">
+        <div class="container">
+            <h2 class="section-title">Collaborators</h2>
+
+            <!-- BEGIN GENERATED: collaborators -->
+            <figure class="collaborators-figure">
+                <img src="img/collab.jpg" alt="Collaborators" loading="lazy">
+            </figure>
+            <p class="collaborators-intro">I‘ve worked or I’m currently working on various papers and projects with the following:</p>
+            <ul class="collaborator-grid">
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Aylon Manor</span>
+                    <span class="collaborator-affiliation">University of Pittsburgh, Center for Governance and Markets</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Paul Dragos Aligica</span>
+                    <span class="collaborator-affiliation">Mercatus Center</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Peter Boettke</span>
+                    <span class="collaborator-affiliation">George Mason University, Economics Department</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Anthony Evans</span>
+                    <span class="collaborator-affiliation">ESCP Europe Business School, Economics Department</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Andrew Farrant</span>
+                    <span class="collaborator-affiliation">Dickinson College, Economics Department</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Santiago José Gangotena</span>
+                    <span class="collaborator-affiliation">Universidad San Francisco de Quito, Colegio de Administración y Economia</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Brian Kogelmann</span>
+                    <span class="collaborator-affiliation">Purdue University, Philosophy and Political Science</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Jayme Lemke</span>
+                    <span class="collaborator-affiliation">Mercatus Center</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Mark Lutter</span>
+                    <span class="collaborator-affiliation">Charter Cities Institute</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Ed McPhail</span>
+                    <span class="collaborator-affiliation">Dickinson College, Economics Department</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Lotta Moberg</span>
+                    <span class="collaborator-affiliation">Dynamic Allocations Strategies team at William Blair</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Christine Ngo</span>
+                    <span class="collaborator-affiliation">Bucknell University, Economics Department</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Olga Nicoara</span>
+                    <span class="collaborator-affiliation">Ursinus College, Department of Business and Economics</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Kyle O’Donnell</span>
+                    <span class="collaborator-affiliation">Charles Koch Foundation</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Alex Salter</span>
+                    <span class="collaborator-affiliation">Texas Tech University, Rawls College of Business</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Ryan Safner</span>
+                    <span class="collaborator-affiliation">Economist at the Office of the Chief Economist at the U.S. Copyright Office</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Edella Schlager</span>
+                    <span class="collaborator-affiliation">University of Arizona, School of Government &amp; Public Policy</span>
+                </li>
+                <li class="collaborator-card">
+                    <span class="collaborator-name">Chad Van Schoelandt</span>
+                    <span class="collaborator-affiliation">Tulane University, Philosophy Department and Murphy Institute’s Center for Ethics</span>
+                </li>
+            </ul>
+            <!-- END GENERATED: collaborators -->
+        </div>
+    </section>
+
+    <!-- Full CV Section -->
+    <section id="cv" class="section">
+        <div class="container">
+            <h2 class="section-title">Curriculum Vitae</h2>
+            
+            <!-- BEGIN GENERATED: cv -->
+            <div class="cv-content">
+                <h3>Education</h3>
+                <div class="cv-entry">
+                    <div class="cv-year">2015</div>
+                    <div class="cv-detail">
+                        <p><strong>Economics, Ph.D.</strong>, 2015, George Mason University, Fairfax VA, United States</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2013</div>
+                    <div class="cv-detail">
+                        <p><strong>Economics, M.A.</strong>, 2013, George Mason University, Fairfax VA, United States</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2005</div>
+                    <div class="cv-detail">
+                        <p><strong>Physics, M.S.</strong>, 2005, University of Bucharest, Bucharest, Romania</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2003</div>
+                    <div class="cv-detail">
+                        <p><strong>Physics, B.S.</strong>, 2003, Hyperion University, Bucharest, Romania</p>
+                    </div>
+                </div>
+                <h3>Professional Experience</h3>
+                <div class="cv-entry">
+                    <div class="cv-year">2021–present</div>
+                    <div class="cv-detail">
+                        <p><strong>Associate Professor</strong> (tenured) at University of Arizona, Department of Political Economy and Moral Science, Tucson, AZ, July 2021 – present.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2026–2027</div>
+                    <div class="cv-detail">
+                        <p><strong>Research fellow</strong> (on sabbatical from University of Arizona) at Tulane University, Murphy Institute, July 2026 – May 2027.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2019–2021</div>
+                    <div class="cv-detail">
+                        <p><strong>Assistant Professor</strong> (tenure-track) at University of Arizona, Department of Political Economy and Moral Science, Tucson, AZ, August 2019 – June 2021.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2015–2019</div>
+                    <div class="cv-detail">
+                        <p><strong>Assistant Professor</strong> (tenure-track) at Dickinson College, Department of Economics, Carlisle PA, July 2015 – June 2019.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2013–2014</div>
+                    <div class="cv-detail">
+                        <p><strong>Graduate Research Assistant</strong> at <em>Mercatus Center</em> at George Mason University, Fairfax VA, August 2013 – May 2014, and August 2014 – May 2015.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2010–2012</div>
+                    <div class="cv-detail">
+                        <p><strong>Associate researcher</strong> to the "Normev: The Emergence and Evolution of Social Norms" project by the <em>Research Center for Applied Ethics</em> at the Department of Philosophy, University of Bucharest, November 2010 – May 2012.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2023–present</div>
+                    <div class="cv-detail">
+                        <p><strong>Director of Graduate Studies</strong> at University of Arizona, Department of Political Economy and Moral Science, Tucson, AZ, August 2023 – Present.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2022–present</div>
+                    <div class="cv-detail">
+                        <p><strong>Faculty adviser</strong> for the Bentham Student Club at University of Arizona, February, 2022 –- present.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2020–2023</div>
+                    <div class="cv-detail">
+                        <p><strong>Department Head</strong> at University of Arizona, Department of Political Economy and Moral Science, Tucson, AZ, October 2020 – July 2023.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2007–2011</div>
+                    <div class="cv-detail">
+                        <p><strong>Program coordinator and researcher</strong> at the <em>Center for Institutional Analysis and Development (CADI)</em>, Bucharest, Romania, January 2007 – August 2011.</p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">2005–2006</div>
+                    <div class="cv-detail">
+                        <p><strong>Science and technology editor</strong> at <em>Softpedia.com</em>, Bucharest, Romania, December 2005 – December 2006.</p>
+                    </div>
+                </div>
+                <h3>Affiliations</h3>
+                <p class="affiliations-text">American Economic Association, Academy of Management, Southern Economic Association, Public Choice Society, Ostrom Workshop, International Association for the Study of the Commons, Association of Private Enterprise and Education, Society for the Development of Austrian Economics, Society for Institutional &amp; Organizational Economics, World Interdisciplinary Network for Institutional Research.</p>
+                <h3>Skills &amp; Languages</h3>
+                <div class="cv-entry">
+                    <div class="cv-year">Programming</div>
+                    <div class="cv-detail">
+                        <p><em>R</em>, <em>Stata</em>, <em>Python</em>, <em>Mathematica</em>, <em>MATLAB</em>, <em>NetLogo</em></p>
+                    </div>
+                </div>
+                <div class="cv-entry">
+                    <div class="cv-year">Languages</div>
+                    <div class="cv-detail">
+                        <p>English (fluent), Romanian (fluent), French (functional, reading)</p>
+                    </div>
+                </div>
+            </div>
+            <!-- END GENERATED: cv -->
+            
+            <div class="cv-download">
+                <a href="Tarko-CV.pdf" class="btn btn-primary" target="_blank">Download Full CV (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p class="footer-name">Vlad Tarko</p>
+                    <p>Associate Professor of Political Economy and Moral Science</p>
+                    <p>University of Arizona</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:vladtarko@arizona.edu">Email</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vlad Tarko. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
