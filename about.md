@@ -8,7 +8,7 @@ I’ve previously been assistant professor of economics at Dickinson College fro
 
 My latest book is [Understanding Capitalism: An Introduction to Political Economy](https://www.amazon.com/Understanding-Capitalism-Introduction-Political-Economy/dp/1509548181) (Polity Press 2026), and I’m in the process of finishing _The Allure of the Liberal Dictator_ (under contract with Cambridge University Press), co-authored with Andrew Farrant. I am also co-editing _The Elgar Companion to PPE_ (under contract with Elgar Publishing) with Chad Van Schoelandt, which is focused on exploring the frontier research agenda in PPE.
 
-I have previously published [Elinor Ostrom: An Intellectual Biography](https://www.amazon.com/Elinor-Ostrom-Intellectual-Vlad-Tarko/dp/1783485892) (Rowman & Littlefield International, 2016), and co-authored a [Public Governance](https://www.amazon.com/PUBLIC-GOVERNANCE-CLASSICAL-LIBERAL-PERSPECTIVE/dp/0190267038), a book exploring the classical liberal perspective on the role of public administration in relation to markets and democratic politics (Oxford University Press, 2019).
+I have previously published [Elinor Ostrom: An Intellectual Biography](https://www.amazon.com/Elinor-Ostrom-Intellectual-Vlad-Tarko/dp/1783485892) (Rowman & Littlefield International, 2016), and co-authored a [Public Governance and the Classical Liberal Perspective](https://www.amazon.com/PUBLIC-GOVERNANCE-CLASSICAL-LIBERAL-PERSPECTIVE/dp/0190267038), a book exploring the classical liberal perspective on the role of public administration in relation to markets and democratic politics (Oxford University Press, 2019).
 
 ## Research interests
 
